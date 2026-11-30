@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "source": "The Verge AI",
+    "published_at": "2026-11-29",
+    "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week regarding the company's operations. He will first attend a private House session with intelligence and foreign affairs committees, facing questions about his relationship with a suspected Chinese spy and alleged chip sales to China via intermediaries. Huang will then appear at a public Senate Banking Committee hearing, as lawmakers from both parties are scrutinizing Nvidia's actions and his leadership amidst concerns over national security and trade.",
+    "tags": [
+      "business",
+      "politics",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/d39c1898c840652e5e79.svg",
+    "image_alt": "A diagram showing a CEO testifying before Congress, with lines branching to two areas of inquiry: chip sales to China and suspected spy allegations."
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-29",
+    "summary": "Indian AI startup Rocket, which aimed to rival companies like Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December. The decision followed investors canceling a planned funding round due to a serious medical condition suffered by co-founder and CEO Vishal Virani, leaving the company with limited runway. This closure highlights the precarious nature of startup funding, especially when compounded by leadership health crises and reported financial scrutiny, impacting its user base.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/b04628a87ad1ea48196f.svg",
+    "image_alt": "A bottleneck diagram showing a startup rocket unable to pass through a constricted funding pipeline, leading to its shutdown."
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-29",
+    "summary": "Xpanceo and Grapheal, two deep tech startups, are advancing next-generation wearable technology by developing smart contact lenses and smart bandages that interface directly with the human body. Xpanceo plans to unveil an integrated smart lens prototype in early 2027, combining on-eye display, connectivity, power, and health monitoring, while Grapheal's graphene-based smart bandages aim to monitor diabetic and post-surgical wounds. These innovations seek to overcome fragmented digital experiences and provide real-time biochemical data, offering more comprehensive health insights and improving care for chronic conditions like diabetic foot ulcers.",
+    "tags": [
+      "technology",
+      "health",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/20a4c707eaba9bc75a45.svg",
+    "image_alt": "Diagram showing a human body as the interface for smart contact lenses and smart bandages, illustrating how technology integrates directly for health monitoring."
+  },
+  {
+    "title": "Show HN: FinShield – Windows AppContainer sandboxing for mainstream AI agents",
+    "url": "https://github.com/finogeeks/finsafe",
+    "source": "Hacker News AI",
+    "published_at": "2026-11-30",
+    "summary": "FinShield is a new Windows application that sandboxes AI agents, limiting their access to files, system functions, and desktop operations. It provides configurable boundaries for execution processes, with default protections for directories and system restrictions, and offers specific plugins for sensitive information detection and redaction. This protection aims to prevent AI agents from exposing private information through screenshots, disrupting work with pop-ups, or damaging the working environment through unauthorized file or process operations.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 3,
+    "image_url": "images/037321ef560fbdbc9f48.svg",
+    "image_alt": "A diagram showing an AI agent inside a FinShield sandbox, with an arrow attempting to exit the sandbox crossed out, illustrating blocked unauthorized access."
+  },
+  {
+    "title": "Open source extension to save AI chats locally or on Obsidian",
+    "url": "https://github.com/mdrzn/getAnamne",
+    "source": "Hacker News AI",
+    "published_at": "2026-11-30",
+    "summary": "Anamne, a free, open-source Chrome extension, automatically saves users' AI conversations from various platforms into a private, searchable archive. The tool supports major AI assistants like ChatGPT and Claude, capturing chats and associated images, and offers optional synchronization to Obsidian as Markdown notes for organized storage. This functionality provides users with a comprehensive, personal record of their AI interactions, enabling easy retrieval, management, and long-term preservation of valuable information.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/2e0761ff876e8ea23ee9.svg",
+    "image_alt": "Diagram showing an AI chat window feeding into a digital archive, which then branches to local storage and Obsidian sync, explaining how AI conversations are saved."
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-29",
+    "summary": "A hedge fund manager secretly recorded his dates and used an AI chatbot for feedback, aiming to optimize his romantic pursuits. He utilized the Granola app to transcribe conversations and Anthropic's Claude for \"post-date intelligence reports,\" a practice legal in New York's one-party consent state. However, his dates found the recordings creepy and bizarre, ultimately leading to his ban from Hinge and other Match-owned dating applications.",
+    "tags": [
+      "technology",
+      "ai",
+      "culture"
+    ],
+    "importance": 2,
+    "image_url": "images/7e00845fec6dd605b45d.svg",
+    "image_alt": "A pipeline shows a phone secretly recording a date, feeding the transcript to an AI chatbot for feedback, which ultimately results in a dating app ban."
+  },
+  {
+    "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+    "url": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "source": "Hacker News AI",
+    "published_at": "2026-11-30",
+    "summary": "OpenAI has petitioned an Indian court to declare that Indian copyright law does not extend to artificial intelligence training activities conducted outside of India. This legal challenge, known only from its headline-level development, seeks to clarify the jurisdictional limits of national copyright statutes in the context of global AI development. The ruling could establish a significant precedent regarding the international applicability of copyright law for AI models trained on diverse datasets across different countries, potentially influencing how AI companies operate worldwide.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 2,
+    "image_url": "images/0e2593b2ca4dccfa13c1.svg",
+    "image_alt": "A diagram showing an Indian court ruling on whether national copyright law applies to AI training conducted overseas, limiting its global reach."
+  },
+  {
+    "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
+    "url": "https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/",
+    "source": "Hacker News AI",
+    "published_at": "2026-11-30",
+    "summary": "The Federal Reserve has reportedly identified a significant $3 trillion risk within the artificial intelligence stock market, according to a recent headline. The specific details regarding how the Fed exposed this risk, the underlying vulnerabilities in AI stocks, or the methodology used to arrive at the $3 trillion figure are not elaborated upon in the available information. Consequently, the precise implications for market participants and the broader economic stability, stemming from this identified risk, remain unclear without further article content.",
+    "tags": [
+      "business",
+      "technology",
+      "ai"
+    ],
+    "importance": 2,
+    "image_url": "images/f097f0254e36c2cf9df9.svg",
+    "image_alt": "A diagram showing AI stocks appearing stable, then a Fed review revealing a hidden $3 trillion market risk."
+  }
+]
