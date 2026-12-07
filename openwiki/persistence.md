@@ -33,7 +33,9 @@ cache eviction can lose historical seen state.
 [`news_buddy/rag.py`](../news_buddy/rag.py) uses a persistent Chroma collection
 named `articles` and Google `models/gemini-embedding-2`. It uses distinct
 retrieval-document and retrieval-query task types and requires
-`GOOGLE_API_KEY`.
+`GOOGLE_API_KEY`. Before embedding, [`news_buddy/knowledge_base.py`](
+../news_buddy/knowledge_base.py) writes each accepted article as an OKF
+formatted file, and that OKF text becomes what is embedded.
 
 The graph embeds accepted articles only when RAG is enabled. Failures are
 treated as warnings so an embedding outage does not block a digest. The daily

@@ -41,7 +41,8 @@ GitHub Pages deployment are not graph nodes.
   `max_articles`.
 - `summarize_articles_node`: extracts and summarizes selected articles in a
   five-worker thread pool, scores summaries, performs at most one configured
-  strict retry, and handles seen-state/RAG writes.
+  strict retry, handles image brief repair when `brief_retry` is enabled, and
+  handles seen-state/RAG writes.
 - `generate_article_images_node`: skips disabled, dry-run, and normal test-run
   image work; otherwise loads or creates per-article images.
 - `format_digest_node`: sorts by importance, creates top stories, then groups
