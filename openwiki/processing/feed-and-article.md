@@ -78,9 +78,11 @@ summary when extraction is empty and sends at most 2,600 body characters to
 the model.
 
 The summary model must return a complete article image brief. A failed model
-call or invalid brief produces a low-importance title/RSS fallback item, which
-later causes required production image validation to stop publication instead
-of silently generating a generic image.
+call or invalid brief first triggers one repair attempt (`images.brief_retry`),
+keeping the accepted summary and fixing only the image plan. If repair still
+fails, the article publishes without an image instead of blocking the whole
+digest. A truly failed model call falls back to a low-importance title/RSS
+summary item.
 
 ## Related pages
 
