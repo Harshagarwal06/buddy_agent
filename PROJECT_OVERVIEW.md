@@ -1373,11 +1373,13 @@ Notably hardened:
 - A **retry loop**: two 10-minute attempts with a 60s cooldown; a timed-out
   attempt is cleaned with `git checkout -- openwiki && git clean -fd openwiki`
   so the retry starts from a clean tree.
-- **Model choice is documented in a comment**: `nvidia/nemotron-3-super-120b-a12b`,
-  deliberately *not* a reasoning model — the previous nano-omni reasoning model
-  returned 4,246 tokens against a 1,200-token cap, and that overhead compounded
-  across agentic turns until the attempt timed out. This MoE (120B total, ~12B
-  active) finished the same probe in 20.8s within the limit.
+- **Model choice is documented in a comment**: `nvidia/nemotron-3.5-super-vl-120b-a12b`,
+  the same-size successor to `nvidia/nemotron-3-super-120b-a12b` (end of life
+  2026-10-03, now HTTP 410). The choice is deliberately *not* a reasoning
+  model — the previous nano-omni reasoning model returned 4,246 tokens against
+  a 1,200-token cap, and that overhead compounded across agentic turns until
+  the attempt timed out. The retired 3 Super MoE (120B total, ~12B active)
+  finished the same probe in 20.8s within the limit.
 - Runs `scripts/validate_openwiki.py` before opening the PR.
 - Opens a **draft** PR restricted to `add-paths: openwiki` — `AGENTS.md` and
   `CLAUDE.md` are deliberately excluded so an automated run cannot rewrite the
