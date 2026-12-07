@@ -19,10 +19,11 @@ contract. Supported layouts are `pipeline`, `branching`, `comparison`,
 `before_after`, `bottleneck`, and `layers`.
 
 The model-facing visual direction is read from the marked section of
-[`prompts/image_style.md`](../prompts/image_style.md). The generator combines
-that style with the article brief and a negative prompt. The image model is
-asked to leave the visual itself wordless; News Buddy adds a deterministic
-publisher-rendered label band afterward.
+[`prompts/image_style.md`](../prompts/image_style.md). For the NVIDIA
+provider, `images.negative_prompt` is ignored — FLUX.2 accepts no negative
+prompt, and the adapter warns if one is configured instead of sending it.
+Positive visual constraints live entirely in `prompts/image_style.md`; News
+Buddy adds a deterministic publisher-rendered label band afterward.
 
 ## Providers and output
 
@@ -64,9 +65,12 @@ production issue:
   enabled.
 - When `images.enabled` is false, articles continue without generated images.
 
-The current configuration enables both required-brief and require-all behavior,
-so normal publication fails closed instead of silently shipping generic or
-missing visuals.
+The current configuration enables required-brief but not require-all, so an
+invalid article brief triggers a single repair attempt (controlled by
+`images.brief_retry`); if repair still fails, the article publishes without an
+image rather than blocking the whole digest. `images.style_version`
+(`explainer-v10` in the current config) is part of the cache identity, so a
+style version change intentionally invalidates previously cached visuals.
 
 ## Related pages
 

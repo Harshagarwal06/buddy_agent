@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-30T11:22:47.708Z",
+  "updatedAt": "2026-12-07T01:24:13.754Z",
   "command": "update",
-  "gitHead": "72a3a2a1a2b11695c174dfe0f09a696fef5baa59",
-  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "gitHead": "00ba03be02a9fdd7411f266f2666ce26b78418d8",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
   "status": "complete",
   "language": "en"
 }
