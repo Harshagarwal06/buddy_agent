@@ -188,3 +188,28 @@ def test_summarize_node_keeps_the_summary_and_drops_only_the_image(monkeypatch):
     assert article["tags"] == ["ai", "security"]
     # No half-brief leaks downstream.
     assert not any(key.startswith("image_") for key in article)
+
+
+def test_gemini_content_blocks_are_parsed(monkeypatch):
+    """Gemini can return a list of content blocks (text + thought signature)
+    instead of a plain string; the JSON inside the text block must still parse."""
+
+    class _BlockResp:
+        content = [
+            {
+                "type": "text",
+                "text": json.dumps(_payload()),
+                "extras": {"signature": "opaque-thought-signature"},
+            }
+        ]
+        usage_metadata = {"input_tokens": 900, "output_tokens": 120}
+
+    monkeypatch.setattr(agent._extract, "extract_body", lambda url: "article body")
+    monkeypatch.setattr(agent, "_invoke_with_retry", lambda *_a, **_k: _BlockResp())
+
+    enriched, tokens, _body = agent._summarize_one(object(), _item())
+
+    assert enriched["summary"] == _GOOD_SUMMARY
+    assert enriched["image_layout"] == "branching"
+    assert enriched["image_labels"] == ["agent", "three networks", "disclosure"]
+    assert tokens == 1020
