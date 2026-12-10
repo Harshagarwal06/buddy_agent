@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="News Buddy’s curated AI news briefing for Dec 10, 2026.">
+<title>News Buddy — Dec 10, 2026</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function() {
+  var saved = null;
+  try { saved = localStorage.getItem('nb-theme'); } catch (error) {}
+  var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+/* Hallmark · macrostructure: Long Document · variation: full-width split lead + 2-column briefing + 3-column desk · tone: editorial · theme: studied-DNA */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--space-lg); }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--color-selection); color: var(--color-ink); }
+a { color: inherit; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: var(--rule-heavy) solid var(--color-focus); outline-offset: var(--space-2xs); }
+button:disabled, [aria-disabled="true"] { color: var(--color-faint); cursor: not-allowed; opacity: .55; }
+.sr-only, .card-stars-quiet {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: fixed; inset: var(--space-sm) auto auto var(--space-sm); z-index: var(--z-toast);
+  padding: var(--space-sm) var(--space-md); background: var(--color-ink);
+  color: var(--color-paper); font-family: var(--font-ui); font-weight: 600;
+  text-decoration: none; transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }
+.progress-track {
+  position: fixed; inset: 0 0 auto; height: var(--space-3xs);
+  z-index: var(--z-sticky); pointer-events: none;
+}
+.progress-fill { width: 0; height: 100%; background: var(--color-accent); }
+.site-shell { width: min(100%, var(--page-width)); margin-inline: auto; padding-inline: var(--page-gutter); }
+.masthead { padding-block: var(--space-md) var(--space-lg); text-align: center; }
+.issue-line {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center; gap: var(--space-md);
+  min-height: 2.75rem;
+  border-block: var(--rule-hair) solid var(--color-rule);
+  color: var(--color-muted); font-family: var(--font-ui);
+  font-size: var(--text-xs); letter-spacing: .06em; text-transform: uppercase;
+}
+.issue-line > :first-child { justify-self: start; }
+.issue-line > :last-child { justify-self: end; }
+.issue-link { min-height: 2.75rem; display: inline-flex; align-items: center; text-decoration: none; white-space: nowrap; }
+.issue-link:active { color: var(--color-accent-hover); }
+.issue-meta { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.theme-toggle {
+  min-width: 2.75rem; min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center;
+  padding-inline: var(--space-sm); border: 0; border-inline: var(--rule-hair) solid var(--color-rule);
+  border-radius: 0; background: transparent; color: var(--color-ink);
+  cursor: pointer; font-family: var(--font-ui); font-size: var(--text-xs); font-weight: 600;
+  letter-spacing: .04em; text-transform: uppercase; white-space: nowrap;
+}
+.theme-toggle:active { color: var(--color-accent-hover); }
+.theme-toggle .theme-dark-label { display: inline; }
+.theme-toggle .theme-light-label { display: none; }
+[data-theme="dark"] .theme-toggle .theme-dark-label { display: none; }
+[data-theme="dark"] .theme-toggle .theme-light-label { display: inline; }
+.mast-name {
+  margin: var(--space-md) 0 var(--space-xs);
+  color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-display);
+  font-style: normal; font-weight: 700; letter-spacing: -.055em; line-height: .78;
+  overflow-wrap: anywhere; min-width: 0;
+}
+.mast-deck {
+  margin: var(--space-md) auto var(--space-md); max-width: 44ch;
+  color: var(--color-ink-soft); font-size: var(--text-md); line-height: 1.45;
+}
+.mast-rule { height: var(--space-xs); margin: 0; border: 0; border-block: var(--rule-hair) solid var(--color-rule-strong); }
+.source-line {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-xs) var(--space-md);
+  margin-block: var(--space-sm) 0; color: var(--color-muted);
+  font-family: var(--font-ui); font-size: var(--text-2xs); text-transform: uppercase; letter-spacing: .045em;
+}
+.stat-item b { color: var(--color-ink); font-weight: 600; }
+.filter-bar {
+  display: flex; gap: 0; overflow-x: auto; scrollbar-width: none;
+  margin-block: var(--space-md) var(--space-xl);
+  border-block: var(--rule-hair) solid var(--color-rule);
+}
+.filter-bar::-webkit-scrollbar { display: none; }
+.filter-btn {
+  flex: 0 0 auto; min-height: 2.75rem; padding-inline: var(--space-md);
+  border: 0; border-inline-end: var(--rule-hair) solid var(--color-rule);
+  border-radius: 0; background: transparent; color: var(--color-muted);
+  cursor: pointer; font-family: var(--font-ui); font-size: var(--text-xs); font-weight: 600;
+  letter-spacing: .035em; text-transform: uppercase; white-space: nowrap;
+}
+.filter-btn:active { color: var(--color-accent-hover); }
+.filter-btn.active { color: var(--color-paper); background: var(--color-ink); }
+.story-section { margin-block: 0 var(--space-3xl); }
+.story-section.hidden, .article-card.hidden { display: none; }
+.section-heading {
+  display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-lg);
+  padding-block-end: var(--space-sm); border-block-end: var(--rule-heavy) solid var(--color-ink);
+}
+.section-heading h2 {
+  margin: 0; font-family: var(--font-display); font-size: var(--text-xl);
+  font-style: normal; font-weight: 600; line-height: 1; overflow-wrap: anywhere; min-width: 0;
+}
+.section-heading p {
+  margin: 0; color: var(--color-muted); font-family: var(--font-ui);
+  font-size: var(--text-xs); line-height: 1.35; text-align: end;
+}
+.story-list { display: grid; grid-template-columns: minmax(0, 1fr); }
+.article-card {
+  display: block; min-width: 0; padding-block: var(--space-xl);
+  border-block-end: var(--rule-hair) solid var(--color-rule);
+}
+.card-lead { min-width: 0; }
+.card-layout {
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  min-width: 0; gap: var(--space-lg); margin-block-start: var(--space-md);
+}
+.card-image {
+  display: block; min-width: 0; margin: 0; aspect-ratio: 4 / 3; overflow: hidden;
+  align-self: start; border: var(--rule-hair) solid var(--color-rule-strong);
+  border-radius: var(--radius-xs); background: var(--color-paper-muted);
+}
+.card-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card-body { display: flex; min-width: 0; flex-direction: column; justify-content: flex-start; }
+.card-meta {
+  display: flex; flex-wrap: wrap; gap: var(--space-xs);
+  margin-block-end: var(--space-xs); color: var(--color-muted);
+  font-family: var(--font-ui); font-size: var(--text-xs); letter-spacing: .035em; text-transform: uppercase;
+}
+.dot { color: var(--color-faint); }
+.icymi-badge { color: var(--color-accent); white-space: nowrap; }
+.card-header { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; }
+.card-title {
+  color: var(--color-ink); font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem); font-style: normal; font-weight: 600;
+  letter-spacing: -.018em; line-height: 1.08; text-decoration-thickness: var(--rule-hair);
+  text-decoration-color: transparent; text-underline-offset: var(--space-3xs);
+  overflow-wrap: anywhere; min-width: 0;
+}
+.card-title:active { color: var(--color-accent-hover); }
+.card-stars {
+  align-self: flex-start; color: var(--color-accent); font-family: var(--font-ui);
+  font-size: var(--text-2xs); font-weight: 600; letter-spacing: .08em;
+  line-height: 1; text-transform: uppercase; white-space: nowrap;
+}
+.card-summary {
+  max-width: var(--prose-width); margin: 0;
+  color: var(--color-ink-soft); font-size: var(--text-md); line-height: 1.65;
+}
+.card-tail {
+  display: flex; align-items: end; gap: var(--space-lg);
+  margin-block-start: var(--space-lg);
+}
+.card-tags {
+  display: flex; flex-wrap: wrap; gap: var(--space-xs);
+  color: var(--color-muted); font-family: var(--font-ui); font-size: var(--text-2xs);
+  font-weight: 500; letter-spacing: .06em; text-transform: uppercase;
+}
+.tag-separator { color: var(--color-rule-strong); }
+.day-nav {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center; gap: var(--space-sm);
+  padding-block: var(--space-lg); border-block: var(--rule-hair) solid var(--color-rule);
+}
+.nav-btn, .nav-archive a {
+  min-height: 2.75rem; display: inline-flex; align-items: center;
+  color: var(--color-ink); font-family: var(--font-ui); font-size: var(--text-xs);
+  font-weight: 600; letter-spacing: .025em; text-decoration: none; white-space: nowrap;
+}
+.day-nav > :last-child { justify-self: end; }
+.nav-btn:active, .nav-archive a:active { color: var(--color-accent-hover); }
+.nav-disabled { color: var(--color-faint); }
+.empty-state {
+  padding-block: var(--space-2xl); border-block: var(--rule-heavy) solid var(--color-ink);
+  text-align: center;
+}
+.empty-state h2 { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); }
+.empty-state p { margin: var(--space-xs) auto var(--space-md); color: var(--color-muted); }
+.empty-state a {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  color: var(--color-accent); font-family: var(--font-ui); font-weight: 600;
+}
+.site-footer {
+  margin-block-start: var(--space-2xl); padding-block: var(--space-xl) var(--space-2xl);
+  border-block-start: var(--rule-heavy) solid var(--color-ink);
+  color: var(--color-muted); font-family: var(--font-ui); font-size: var(--text-xs); line-height: 1.65;
+}
+.footer-name { color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; }
+.site-footer p { margin: var(--space-xs) 0 0; max-width: 78ch; }
+.site-footer a {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  text-decoration-color: var(--color-rule-strong); text-underline-offset: .18em;
+}
+.site-footer a:active { color: var(--color-accent-hover); }
+@media (min-width: 40rem) {
+  .lead-section .story-list,
+  .story-section:not(.lead-section) .story-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-xl);
+  }
+  .card-hero { grid-column: 1 / -1; }
+  .card-hero.has-image .card-layout {
+    grid-template-columns: minmax(20rem, 1.08fr) minmax(0, .92fr);
+  }
+  .card-hero .card-title { font-size: clamp(2.15rem, 4vw, 3.25rem); }
+  .article-card[data-title-size="long"].card-hero .card-title {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+  }
+  .article-card:not(.card-hero) .card-title { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+}
+@media (min-width: 60rem) {
+  .masthead { padding-block: var(--space-lg) var(--space-xl); }
+  .article-card { padding-block: var(--space-xl); }
+  .card-hero { padding-block: var(--space-2xl); }
+  .card-hero .card-body { padding-inline: var(--space-lg) var(--space-xl); }
+  .story-section:not(.lead-section) .story-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--space-lg);
+  }
+}
+@media (max-width: 39.999rem) {
+  .issue-line { grid-template-columns: minmax(0, 1fr) auto; }
+  .issue-meta { grid-column: 1 / -1; grid-row: 1; justify-self: center; padding-block: var(--space-xs); }
+  .issue-line > :first-child { grid-column: 1; grid-row: 2; }
+  .issue-line > :last-child { grid-column: 2; grid-row: 2; }
+  .mast-name { line-height: .86; }
+  .section-heading { display: grid; gap: var(--space-xs); }
+  .section-heading p { text-align: start; }
+  .article-card { padding-block: var(--space-lg); }
+  .card-tail { align-items: flex-start; flex-direction: column; gap: var(--space-md); }
+  .day-nav { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .nav-archive { grid-column: 1 / -1; grid-row: 1; justify-self: center; }
+  .nav-btn { grid-row: 2; }
+}
+@media (pointer: coarse) {
+  .filter-btn, .theme-toggle, .issue-link, .nav-btn, .nav-archive a { min-height: 3rem; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .issue-link:hover, .theme-toggle:hover, .filter-btn:hover,
+  .nav-btn:hover, .nav-archive a:hover, .site-footer a:hover { color: var(--color-accent); }
+  .card-title:hover { color: var(--color-accent); text-decoration-color: currentColor; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to stories</a>
+<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress"></div></div>
+<div class="site-shell" id="top">
+  <header class="masthead">
+    <div class="issue-line">
+      <a class="issue-link" href="index.html">Archive</a>
+      <span class="issue-meta">Dec 10, 2026 · 8 articles · 3 min read</span>
+      <button class="theme-toggle" type="button" onclick="toggleDark()" id="theme-btn" aria-label="Use dark theme" aria-pressed="false">
+        <span class="theme-dark-label">Night</span><span class="theme-light-label">Day</span>
+      </button>
+    </div>
+    <h1 class="mast-name">News Buddy</h1>
+    <p class="mast-deck">A daily briefing on artificial intelligence—selected for signal, written for clarity.</p>
+    <hr class="mast-rule" aria-hidden="true">
+    <div class="source-line" aria-label="Sources in this issue"><span>Sources</span><span class='stat-item'>TechCrunch AI <b>7</b></span><span class='stat-item'>Apple ML Research <b>1</b></span></div>
+  </header>
+
+  <nav class="filter-bar" aria-label="Filter articles by desk"><button class="filter-btn active" type="button" data-tag="__all__" aria-pressed="true">All desks</button><button class="filter-btn" type="button" data-tag="ai" aria-pressed="false">ai</button><button class="filter-btn" type="button" data-tag="business" aria-pressed="false">business</button><button class="filter-btn" type="button" data-tag="science" aria-pressed="false">science</button><button class="filter-btn" type="button" data-tag="security" aria-pressed="false">security</button><button class="filter-btn" type="button" data-tag="technology" aria-pressed="false">technology</button></nav><p id="filter-status" class="sr-only" aria-live="polite">Showing 8 articles.</p>
+
+  <main id="main-content" tabindex="-1">
+    <section class="story-section lead-section"><div class="section-heading"><h2>The briefing</h2><p>The stories shaping AI today, selected and condensed.</p></div><div class="story-list">
+<article class="article-card card-hero has-image" data-tags="business,technology,ai" data-title-size="standard">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" class="card-title">Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</a>
+      <span class="card-stars" title="Importance 4/5" aria-label="Importance 4 of 5">Must read</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/99b6270734f5657db4d5.svg" alt="Diagram showing financing feeding a data center project leading to a halted stock offering." width="1184" height="880" loading="eager" decoding="async" fetchpriority="high"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Nscale has temporarily halted development on its 8-gigawatt Monarch Compute Campus in West Virginia while struggling to secure necessary project financing. The delay stems from tighter financial conditions and a shifting strategy at Nvidia, which has previously backed major data center deals and invested billions in artificial intelligence infrastructure. This pause threatens a planned capacity agreement with Anthropic and highlights growing financial headwinds across the booming artificial intelligence sector.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="business">business</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span></div></div>
+    </div>
+  </div>
+</article>
+<article class="article-card card-large has-image" data-tags="business,technology,security" data-title-size="long">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" class="card-title">Nvidia just issued a slew of new warnings about problems with its business</a>
+      <span class="card-stars" title="Importance 4/5" aria-label="Importance 4 of 5">Must read</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/5e4d2ebb2f8be7ac3b1d.svg" alt="A three-step pipeline showing how internal warnings and export fines lead to massive cloud financial guarantees." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Nvidia filed its delayed quarterly 10-Q report featuring eleven significant risk factor warnings that shift from hypothetical issues to acknowledging active business problems. The disclosures highlight executive scandals, unreliable internal financial controls, potential export control fines, and one hundred eighteen billion dollars in guarantees tied to struggling neocloud partners. These mounting challenges threaten the company&#x27;s financial stability, regulatory compliance, and future revenue streams as international sales face tighter restrictions.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="business">business</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="security">security</span></div></div>
+    </div>
+  </div>
+</article>
+
+<article class="article-card card-large has-image" data-tags="technology,ai,science" data-title-size="long">
+  <div class="card-lead">
+    <div class="card-meta">Apple ML Research <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://machinelearning.apple.com/research/unified-framework-probability-estimation" class="card-title">A Unified Framework for Probability Estimation of Data-Dependent Events</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/5a212a188d8205ff1f54.svg" alt="Flowchart showing data samples splitting into stability and generalization checks to calculate missing mass." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Apple researchers have introduced a unified mathematical framework for estimating the probability that an unknown data distribution assigns to events determined by a sample. The approach analyzes both empirical plug-in estimators and leave-one-out methods, developing a hybrid estimator to handle adaptive missing mass challenges in machine learning predictors. This development improves error estimation accuracy for complex classifiers that combine base rules with memorized exceptions.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="science">science</span></div></div>
+    </div>
+  </div>
+</article>
+
+<article class="article-card card-large has-image" data-tags="technology,business,ai" data-title-size="standard">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" class="card-title">Muse now integrates with Adobe, HubSpot, and more business platforms</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/17316dd4bdfd390cd09a.svg" alt="A pipeline showing business software feeding an artificial intelligence agent to execute automated workflows." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Meta expanded its Muse business AI agent by adding direct integrations with popular enterprise platforms including Adobe, HubSpot, and Shopify. The upgraded software connects multiple business tools to pull operational data, identify sales opportunities, and execute complete marketing workflows under human supervision. By embedding the assistant into paid professional subscription tiers, the company aims to provide small business owners with centralized automation while competing against rival artificial intelligence providers.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="business">business</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span></div></div>
+    </div>
+  </div>
+</article>
+
+<article class="article-card card-large has-image" data-tags="technology,ai,business" data-title-size="long">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/" class="card-title">Sunflower’s AI email app is designed to make your inbox a calmer place</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/a7250b97d8381408329b.svg" alt="A pipeline diagram showing messy emails passing through an AI filter into a calm inbox." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Startup Sunflower is publicly launching an artificial intelligence-driven email application designed to reduce digital stress and replace traditional inbox management. Developed over two years by former tech industry executives, the software utilizes a personalized home tab and intelligent reply features to filter out promotional noise and prioritize relevant messages. This alternative approach aims to alleviate the daily anxiety associated with constant messaging and make personal communication more manageable.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="business">business</span></div></div>
+    </div>
+  </div>
+</article></div></section><section class="story-section"><div class="section-heading"><h2>Technology</h2><p>3 items in this desk.</p></div><div class="story-list">
+<article class="article-card card-normal has-image" data-tags="technology,business,ai" data-title-size="long">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/" class="card-title">Nothing plans to be more than a challenger in AI wearables, says Carl Pei</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/f697bedaca51e18a0830.svg" alt="Pipeline diagram showing wireless earbuds converting audio into digital meeting notes." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Hardware startup Nothing is expanding into artificial intelligence wearables by launching the $199 Ear (note) earbuds designed for capturing meeting notes. Chief Executive Officer Carl Pei stated that the company aims to be a strong challenger in this emerging market rather than maintaining a sub-one-percent global share as it does in smartphones. Facing intense competition from alternative hardware form factors like pins and pendants, the firm leverages its existing audio engineering experience to build hybrid devices that combine music playback with productivity features.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="business">business</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span></div></div>
+    </div>
+  </div>
+</article>
+
+<article class="article-card card-normal has-image" data-tags="technology,ai,business" data-title-size="standard">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/" class="card-title">Instinct brings its AI agent to Google Messages with RCS support</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/76ac666c129ced8721a8.svg" alt="Diagram showing how Instinct AI integrates into Google Messages via RCS to enable rich media and typing indicators." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Artificial intelligence startup Instinct has partnered with Google to integrate its conversational agent into the Android native Google Messages application with Rich Communication Services support. The integration allows the ten-billion-dollar startup to leverage modern texting features such as high-resolution photo sharing, typing indicators, and read receipts across both major mobile operating systems. This cross-platform availability enables consumers to access their persistent tasks and memories directly through familiar native messaging interfaces without downloading standalone applications.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="business">business</span></div></div>
+    </div>
+  </div>
+</article>
+
+<article class="article-card card-normal has-image" data-tags="technology,ai,business" data-title-size="long">
+  <div class="card-lead">
+    <div class="card-meta">TechCrunch AI <span class="dot">·</span> <time datetime="2026-12-10">Dec 10, 2026</time></div>
+    <div class="card-header">
+      <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" class="card-title">Palantir alums hit $1.35B valuation betting on what AI coding tools miss</a>
+      <span class="card-stars" title="Importance 3/5" aria-label="Importance 3 of 5">Recommended</span>
+    </div>
+  </div>
+  <div class="card-layout">
+    <figure class="card-image"><img src="images/b5d8bc118f2add466f32.svg" alt="A three-step pipeline showing legacy software flowing into an AI analysis node to produce an updated enterprise workflow." width="1184" height="880" loading="lazy" decoding="async"></figure>
+    <div class="card-body">
+    <p class='card-summary'>Former Palantir executives founded Conduct to help large enterprises use artificial intelligence for understanding and updating legacy software, securing a $1.35 billion valuation after raising a $100 million funding round led by Iconiq. The startup connects to enterprise software systems like SAP and Oracle to analyze code, configurations, and documentation before changes are made. This approach targets the planning phase of software modification, which founders identify as the primary bottleneck slowing down operational changes in manufacturing and supply chains.</p>
+    <div class="card-tail"><div class="card-tags"><span class="tag-badge" data-tag="technology">technology</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="ai">ai</span><span class="tag-separator" aria-hidden="true">/</span><span class="tag-badge" data-tag="business">business</span></div></div>
+    </div>
+  </div>
+</article></div></section>
+  </main>
+
+  <nav class="day-nav" aria-label="Browse daily issues">
+    <span class="nav-btn nav-disabled"><span aria-hidden="true">←</span> Earlier</span>
+    <div class="nav-archive"><a href="index.html">All issues</a></div>
+    <span class="nav-btn nav-disabled">Later <span aria-hidden="true">→</span></span>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-name">News Buddy</div>
+    <p>Dec 10, 2026. 8 articles selected from public feeds, summarized by the News Buddy pipeline, and linked to the original publishers. <a href="https://github.com/Harshagarwal06/buddy_agent" target="_blank" rel="noopener">View the source on GitHub ↗</a> <a class="footer-top" href="#top">Back to top ↑</a></p>
+  </footer>
+</div>
+
+<script>
+function applyTheme(dark) {
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  var button = document.getElementById('theme-btn');
+  if (button) {
+    button.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    button.setAttribute('aria-label', dark ? 'Use light theme' : 'Use dark theme');
+  }
+}
+function toggleDark() {
+  var now = document.documentElement.getAttribute('data-theme') === 'dark';
+  try { localStorage.setItem('nb-theme', now ? 'light' : 'dark'); } catch (error) {}
+  applyTheme(!now);
+}
+(function() {
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark');
+})();
+
+document.querySelectorAll('.filter-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var tag = this.getAttribute('data-tag');
+    document.querySelectorAll('.filter-btn').forEach(function(other) {
+      var active = other.getAttribute('data-tag') === tag;
+      other.classList.toggle('active', active);
+      other.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    var shown = 0;
+    document.querySelectorAll('.article-card').forEach(function(card) {
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var hidden = tag !== '__all__' && tags.indexOf(tag) === -1;
+      card.classList.toggle('hidden', hidden);
+      if (!hidden) shown++;
+    });
+    document.querySelectorAll('.story-section').forEach(function(section) {
+      section.classList.toggle('hidden', !section.querySelector('.article-card:not(.hidden)'));
+    });
+    var status = document.getElementById('filter-status');
+    if (status) status.textContent = 'Showing ' + shown + ' article' + (shown === 1 ? '.' : 's.');
+  });
+});
+
+var progress = document.getElementById('progress');
+function onScroll() {
+  var root = document.documentElement;
+  var scrollTop = root.scrollTop || document.body.scrollTop;
+  var max = root.scrollHeight - root.clientHeight;
+  progress.style.width = (max > 0 ? scrollTop / max * 100 : 0) + '%';
+}
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+</script>
+</body>
+</html>

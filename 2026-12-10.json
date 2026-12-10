@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Nscale has temporarily halted development on its 8-gigawatt Monarch Compute Campus in West Virginia while struggling to secure necessary project financing. The delay stems from tighter financial conditions and a shifting strategy at Nvidia, which has previously backed major data center deals and invested billions in artificial intelligence infrastructure. This pause threatens a planned capacity agreement with Anthropic and highlights growing financial headwinds across the booming artificial intelligence sector.",
+    "tags": [
+      "business",
+      "technology",
+      "ai"
+    ],
+    "importance": 4,
+    "image_url": "images/99b6270734f5657db4d5.svg",
+    "image_alt": "Diagram showing financing feeding a data center project leading to a halted stock offering."
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Nvidia filed its delayed quarterly 10-Q report featuring eleven significant risk factor warnings that shift from hypothetical issues to acknowledging active business problems. The disclosures highlight executive scandals, unreliable internal financial controls, potential export control fines, and one hundred eighteen billion dollars in guarantees tied to struggling neocloud partners. These mounting challenges threaten the company's financial stability, regulatory compliance, and future revenue streams as international sales face tighter restrictions.",
+    "tags": [
+      "business",
+      "technology",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/5e4d2ebb2f8be7ac3b1d.svg",
+    "image_alt": "A three-step pipeline showing how internal warnings and export fines lead to massive cloud financial guarantees."
+  },
+  {
+    "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+    "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+    "source": "Apple ML Research",
+    "published_at": "2026-12-10",
+    "summary": "Apple researchers have introduced a unified mathematical framework for estimating the probability that an unknown data distribution assigns to events determined by a sample. The approach analyzes both empirical plug-in estimators and leave-one-out methods, developing a hybrid estimator to handle adaptive missing mass challenges in machine learning predictors. This development improves error estimation accuracy for complex classifiers that combine base rules with memorized exceptions.",
+    "tags": [
+      "technology",
+      "ai",
+      "science"
+    ],
+    "importance": 3,
+    "image_url": "images/5a212a188d8205ff1f54.svg",
+    "image_alt": "Flowchart showing data samples splitting into stability and generalization checks to calculate missing mass."
+  },
+  {
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Meta expanded its Muse business AI agent by adding direct integrations with popular enterprise platforms including Adobe, HubSpot, and Shopify. The upgraded software connects multiple business tools to pull operational data, identify sales opportunities, and execute complete marketing workflows under human supervision. By embedding the assistant into paid professional subscription tiers, the company aims to provide small business owners with centralized automation while competing against rival artificial intelligence providers.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/17316dd4bdfd390cd09a.svg",
+    "image_alt": "A pipeline showing business software feeding an artificial intelligence agent to execute automated workflows."
+  },
+  {
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Startup Sunflower is publicly launching an artificial intelligence-driven email application designed to reduce digital stress and replace traditional inbox management. Developed over two years by former tech industry executives, the software utilizes a personalized home tab and intelligent reply features to filter out promotional noise and prioritize relevant messages. This alternative approach aims to alleviate the daily anxiety associated with constant messaging and make personal communication more manageable.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/a7250b97d8381408329b.svg",
+    "image_alt": "A pipeline diagram showing messy emails passing through an AI filter into a calm inbox."
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Hardware startup Nothing is expanding into artificial intelligence wearables by launching the $199 Ear (note) earbuds designed for capturing meeting notes. Chief Executive Officer Carl Pei stated that the company aims to be a strong challenger in this emerging market rather than maintaining a sub-one-percent global share as it does in smartphones. Facing intense competition from alternative hardware form factors like pins and pendants, the firm leverages its existing audio engineering experience to build hybrid devices that combine music playback with productivity features.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/f697bedaca51e18a0830.svg",
+    "image_alt": "Pipeline diagram showing wireless earbuds converting audio into digital meeting notes."
+  },
+  {
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Artificial intelligence startup Instinct has partnered with Google to integrate its conversational agent into the Android native Google Messages application with Rich Communication Services support. The integration allows the ten-billion-dollar startup to leverage modern texting features such as high-resolution photo sharing, typing indicators, and read receipts across both major mobile operating systems. This cross-platform availability enables consumers to access their persistent tasks and memories directly through familiar native messaging interfaces without downloading standalone applications.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/76ac666c129ced8721a8.svg",
+    "image_alt": "Diagram showing how Instinct AI integrates into Google Messages via RCS to enable rich media and typing indicators."
+  },
+  {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Former Palantir executives founded Conduct to help large enterprises use artificial intelligence for understanding and updating legacy software, securing a $1.35 billion valuation after raising a $100 million funding round led by Iconiq. The startup connects to enterprise software systems like SAP and Oracle to analyze code, configurations, and documentation before changes are made. This approach targets the planning phase of software modification, which founders identify as the primary bottleneck slowing down operational changes in manufacturing and supply chains.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/b5d8bc118f2add466f32.svg",
+    "image_alt": "A three-step pipeline showing legacy software flowing into an AI analysis node to produce an updated enterprise workflow."
+  }
+]
