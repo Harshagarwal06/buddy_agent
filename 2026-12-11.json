@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "Nvidia stock closed down 5.5% at $125.57 on Thursday, completely erasing the nearly $1 trillion market value rally sparked by Jensen Huang returning as CEO on November 23. This rapid market reversal coincides with newly disclosed regulatory export risks, congressional scrutiny, and financing troubles among key neocloud partners like Nscale pausing major data center projects. The vanishing bump highlights enduring investor anxieties surrounding artificial intelligence demand and valuation sustainability despite executive leadership changes.",
+    "tags": [
+      "business",
+      "technology",
+      "ai"
+    ],
+    "importance": 4,
+    "image_url": "images/9e4473f573724cbbad57.svg",
+    "image_alt": "Stock chart declining past regulatory fines and data center pauses."
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "United States officials and leading artificial intelligence companies are actively discussing proposals to nationalize frontier research and impose stricter federal security oversight. The primary obstacle to this plan is that many top-tier researchers are foreign nationals born in China and frequently engage in the Silicon Valley lifestyles of polyamory and recreational drug use, disqualifying them from standard security clearances. Implementing these federal restrictions risks alienating essential talent and disrupting the private culture of the labs tasked with developing advanced machine learning models.",
+    "tags": [
+      "technology",
+      "security",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/b05005c1e4cfbc65de7b.svg",
+    "image_alt": "A flowchart showing how foreign citizenship leads to clearance denial for security badges."
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "Heat pump startup Karman Industries secured $320 million in Series B financing to scale its data center cooling technology. The company pivoted from industrial heating to server cooling using rocket-engine-inspired turbomachinery that utilizes carbon dioxide instead of water or harmful refrigerants. The resulting heat processing unit occupies 80 percent less space and uses 10 percent less power than conventional chillers, addressing critical thermal management challenges as server rack densities increase.",
+    "tags": [
+      "technology",
+      "business",
+      "climate"
+    ],
+    "importance": 4,
+    "image_url": "images/593a21735201678a9377.svg",
+    "image_alt": "A pipeline showing rocket turbomachinery driving a carbon dioxide loop to cool dense server racks."
+  },
+  {
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Google senior engineer Jeff Klingner resigned after 14 years, citing deep alarm over the company's reckless pace of artificial intelligence development and broken promises regarding autonomous weapons. Klingner pointed to Google supplying the Pentagon with artificial intelligence and prioritizing self-improving models that create risks like engineered pandemics. His departure highlights a growing movement of safety researchers leaving major labs to protest unregulated artificial intelligence acceleration.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/e44d535e19aa9cf160c6.svg",
+    "image_alt": "Diagram showing how Google coding tools branch into autonomous weapons and recursive self-improving intelligence, prompting employee resignation."
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "AI startup Instinct is releasing a dedicated Android application and expanding to Rich Communication Services after Meta ordered its personal assistant removed from WhatsApp by December 14. Meta enforces restrictions against third-party AI agents on WhatsApp while concurrently promoting its own Muse assistant, which has already accumulated over 35 million downloads globally. This platform enforcement has triggered regulatory scrutiny, including an ongoing antitrust investigation by the United Kingdom's Competition and Markets Authority into anticompetitive behavior.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/397544cbbd6e23271e93.svg",
+    "image_alt": "Diagram showing an AI agent blocked from WhatsApp redirected to a standalone mobile application and RCS messaging."
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "Nvidia CEO Jensen Huang faced intense criticism during a classified hearing with the House Intelligence Committee regarding chip security and export controls. Lawmakers including Rep. Pat Fallon and Rep. Dan Crenshaw expressed deep concern over the company's anti-smuggling safeguards and semiconductor management. The hostile bipartisan response has prompted the House to launch a broader investigation into Commerce Department export oversight, widening regulatory pressure on the chipmaker.",
+    "tags": [
+      "technology",
+      "business",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/b8726fb06eb0c60d11b2.svg",
+    "image_alt": "A diagram mapping microchip security failures to smuggling risks and subsequent congressional investigations."
+  },
+  {
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Nvidia CEO Jensen Huang announced a new compliance model requiring the company to supply complete computer systems instead of individual parts to cloud providers while retaining system ownership. Under this policy, cloud providers must disclose all end users, obtain Commerce Department licensing when required, and undergo physical inspections alongside mandatory Fleet intelligence software tracking. These stricter protocols aim to prevent unauthorized chip diversion and export control evasion following scrutiny over advanced semiconductors found in restricted regions.",
+    "tags": [
+      "technology",
+      "business",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/e71db4eeb247130ea1d6.svg",
+    "image_alt": "A three-step pipeline showing Nvidia delivering complete systems, conducting compliance checks, and enforcing export licensing for cloud users."
+  },
+  {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-10",
+    "summary": "Google is updating Gemini in Chrome to automatically apply saved reusable instruction sets called skills whenever they match active web tasks. Users can build these automation profiles through conversational prompts and attach reference files to guide specific tasks like drafting emails or checking recipes. This autonomous capability shifts the browser assistant from a basic reactive chatbot into a proactive workflow tool that adapts directly to individual user habits without requiring repeated manual prompts.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/f46eb8af9f4522062b88.svg",
+    "image_alt": "Pipeline diagram showing a browser window connecting to a saved skill scroll, which flows into an automated email draft."
+  }
+]
