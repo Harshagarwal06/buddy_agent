@@ -1,0 +1,119 @@
+[
+  {
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge AI",
+    "published_at": "2026-12-11",
+    "summary": "OpenAI is rolling out its new flagship AI model, GPT-6.3 Astra, which can natively process audio and video streams directly instead of converting them into still images and text transcripts first. The updated architecture delivers major performance gains for creative tasks, reduces token usage by analyzing frames together, and features a new persistent mode for tackling complex tasks over extended periods. These enhancements allow the model to operate faster and more efficiently across coding, engineering, and multi-step agentic workflows.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/1082232c31df9ad9485c.svg",
+    "image_alt": "Flowchart showing raw audio and video entering a native processing model to yield lower token usage."
+  },
+  {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-12",
+    "summary": "Hyprlabs startup founder Tim Kentley-Klay publicly showcased Roobot, a shape-shifting delivery robot designed to transport food from restaurants to customers. The vehicle features oversized tires, reaches speeds up to 25 miles per hour, and can navigate roads, sidewalks, and indoor environments while carrying up to 22 pounds. By operating at an estimated cost of 20 cents per delivery, the company plans to charge restaurants a flat 10 percent platform fee while eliminating customer delivery fees.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/736a198c6d7be1ec0935.svg",
+    "image_alt": "A pipeline diagram showing a delivery robot transforming from a road vehicle into compact mode for indoor travel and final table delivery."
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-11",
+    "summary": "SpaceX is constructing a 64-foot tall wall around the Southaven, Mississippi power plant feeding its Colossus data centers to reduce persistent neighborhood noise complaints. The six-story barrier is scheduled for completion by January, addressing issues raised in resident lawsuits regarding constant noise from the facility's gas turbines. While the structure may attenuate sound levels, researchers note it will not address heavy nitrogen oxide emissions released by the power generation equipment.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/0db2d8c3a0f0a7bbe1e4.svg",
+    "image_alt": "A diagram tracing noise from a power plant turbine through a 64-foot wall toward nearby homes."
+  },
+  {
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": "The Verge AI",
+    "published_at": "2026-12-11",
+    "summary": "Google expanded its SynthID Detector tool to read C2PA content credentials, enabling the software to spot AI-generated media and trace editing histories across a broader range of tools. While SynthID currently has limited industry support from companies like OpenAI and Apple, C2PA standards are already backed by major camera manufacturers and editing software like Adobe Photoshop. This integration helps verify digital provenance by combining pixel-level watermark detection with cryptographic digital signatures and recorded edit logs.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/c14cfd2cd003c6ec1296.svg",
+    "image_alt": "A flowchart showing digital files passing through metadata checks and watermarking scanners to generate verified edit histories."
+  },
+  {
+    "title": "Sergey Brin Says Staying Retired Would Have Been a 'Big Mistake' as He Tightens Grip on Google's Gemini - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cVM1bVJMNzBTQWlrRlhSckFKQl93OTJfaEp3akdjZkRLTWtVdUdqLUxlTEVJTVdYZ043UGFfMFdMS2JxQUtjeVF6RmhabU93OXE0TU9nYVo2MmFSSmZPOXNBTkh5UUJHX1dBRkZNUlBjLTlraVE?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2026-12-12",
+    "summary": "Google co-founder Sergey Brin stated that remaining in retirement would have been a major mistake as he actively tightens his oversight of the company's Gemini artificial intelligence project. Brin has reportedly increased his hands-on involvement at Google to help guide the development of its core AI models amid intensifying industry competition. This renewed operational focus highlights the critical urgency technology leadership places on securing a dominant position in generative intelligence.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/9496dc94794992d196c1.svg",
+    "image_alt": "Process flow showing Sergey Brin moving from retirement to direct leadership of the Gemini artificial intelligence project."
+  },
+  {
+    "title": "Google’s Gemini intelligent eyewear hits stores with Gentle Monster and Warby Parker - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYakhreVlZb3FmLU9iMkI5WF8wa1owVXdsYzRCcFRFNGZEakN3R21RLVg5YkFmWkZneVhnT2tSWUpZblQ3aGwtUjhQMlJjclJ6SGZjWXp5VlA0a044eURPX2lFUWZPMkxuUFY5Q0FwRjlBWGk4Q3NJekpR?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2026-12-11",
+    "summary": "Google has launched new intelligent eyewear powered by its Gemini artificial intelligence in partnership with retail brands Gentle Monster and Warby Parker. The rollout brings multimodal AI assistant capabilities directly into commercial frames available for consumer purchase in retail stores. This hardware integration allows users to interact with Gemini through voice and visual inputs while wearing everyday fashion frames, expanding consumer access to wearable artificial intelligence.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/690fcf6a229567bd74c1.svg",
+    "image_alt": "Diagram showing smart frames connecting to AI cloud for voice output."
+  },
+  {
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "source": "The Verge AI",
+    "published_at": "2026-12-12",
+    "summary": "Creator Sujal Jaiswar recently released an artificial intelligence-generated video series titled Desi Batman that reimagines the DC Comics superhero in rural India. Produced using consumer-grade tools for under sixty dollars, the shorts substitute traditional elements like the Bat-Signal with an old Nokia phone and a village bull. These machine-generated projects highlight how automated video tools can quickly mimic Hollywood aesthetics but still lack the homespun ingenuity and emotional charm of traditional human-made fan films.",
+    "tags": [
+      "technology",
+      "culture",
+      "ai"
+    ],
+    "importance": 2,
+    "image_url": "images/288ea47b63026957f996.svg",
+    "image_alt": "A pipeline diagram showing cheap AI tools generating a rural superhero video that lacks human charm compared to traditional studio films."
+  },
+  {
+    "title": "Google Recruiting Ad Team Explicitly For Gemini 12/08/2026 - MediaPost",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRHR2aHlIcDlUZkZjX3hkbGl4dTZVX25pRTRSZm56VW9lb283RTkyQ0oxeXhodjZiYlNGdENMWi1MYi01TFdJanZjUkMxcVNub0o2ZnUtQ2RmbDhQaVl1VWZlTERBektHZzBsR0dkc1VoVHZ0RkdzaWFMVGJPN21US0t2d3d4RjRKRGpyRWZBckFNQnVSVUpEbFNPMTNlSUJzMUJoeHJZbw?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2026-12-11",
+    "summary": "Google is recruiting an advertising team specifically focused on the Gemini artificial intelligence platform. The hiring initiative indicates an upcoming expansion of AI integration into the company's core monetization and commercial products. This development highlights the acceleration of commercial monetization strategies for generative artificial intelligence across major technology platforms.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 1,
+    "image_url": "images/53b1dc03366a811b74eb.svg",
+    "image_alt": "A flowchart showing Google recruiting an ad team for Gemini, leading to AI-driven commercial advertisements."
+  }
+]
