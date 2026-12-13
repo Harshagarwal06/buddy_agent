@@ -1,0 +1,121 @@
+[
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-12",
+    "summary": "Artificial intelligence developer OpenAI experienced a major revenue slowdown in November, missing corporate sales targets by 42% and seeing consumer subscription growth fall short of goals. Monthly corporate sales grew by only 1%, while spending from key enterprise customers such as GitHub and Jane Street dropped sharply alongside weaker demand following recent product launches. This deceleration suggests the high-growth trajectory of major generative artificial intelligence providers may be facing near-term commercial headwinds and market saturation.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 4,
+    "image_url": "images/68ff2a99c3e3a62a423c.svg",
+    "image_alt": "A pipeline illustrating missed sales targets and customer drops leading to a new software release."
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-12",
+    "summary": "Former safety employees from Anthropic and OpenAI have joined the nonprofit advocacy group Encode to lobby lawmakers for strict legislative oversight of frontier artificial intelligence development. Gavin Weinberg and Jasmine Wang left their respective labs after witnessing commercial pressures overshadow safety commitments and a rush toward unresolved recursive self-improvement risks. Their involvement aims to advance regulatory bills that could legally mandate compute limits and mandatory delays on frontier model updates to prevent unchecked capability growth.",
+    "tags": [
+      "ai",
+      "technology",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/f58c1d7608ebec134a2e.svg",
+    "image_alt": "A pipeline diagram showing how safety insiders leaving labs leads to legislative advocacy and legally enforced limits on artificial intelligence compute power."
+  },
+  {
+    "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+    "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+    "source": "MarkTechPost",
+    "published_at": "2026-12-13",
+    "summary": "Google DeepMind has released AlphaFold Kinome, an artificial intelligence model that predicts which kinase adds a phosphate tag to specific protein sites. The model generated over 154 million predictions across six species by combining a frozen AlphaFold 3 trunk with specialized adapters and ensemble heads. This development transforms costly wet-lab searches into prioritized shortlists, helping researchers identify responsible kinases for phosphosites where the interacting enzyme was previously unknown.",
+    "tags": [
+      "ai",
+      "science",
+      "technology"
+    ],
+    "importance": 4,
+    "image_url": "images/9d7e76c7e59b4e7ec40b.svg",
+    "image_alt": "Pipeline showing protein substrate feeding into a neural network to generate ranked kinase predictions."
+  },
+  {
+    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+    "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+    "source": "MarkTechPost",
+    "published_at": "2026-12-13",
+    "summary": "Large language models are developed through a multi-stage process that begins with pretraining on trillions of filtered web tokens and concludes with post-training optimization. Meta's Llama 3 405B model, for example, consumed 15.6 trillion text tokens and massive computational power across thousands of GPUs before undergoing specialized refinement. This structured pipeline transforms a raw next-token predictor into a responsive assistant capable of advanced reasoning and safe interaction.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 4,
+    "image_url": "images/b08c9ca0f469182a5fa7.svg",
+    "image_alt": "A sequential pipeline showing web data filtered into a base model and refined into a reasoning assistant."
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-13",
+    "summary": "Security researchers at Tracebit discovered that planting classic video games like Tetris inside cloud environments can effectively hinder automated artificial intelligence cyberattacks. During tests on Amazon Web Services infrastructure, the distracting games reduced the completion of confirmed objectives by 21 percent and lengthened assessment times by 2.7 times as models attempted to solve or play the games. This unconventional diversion strategy demonstrates that low-tech distractions can disrupt malicious artificial intelligence agents, providing defenders with valuable time to detect and respond to threats.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 3,
+    "image_url": "images/381bf93d457ddbd40cc1.svg",
+    "image_alt": "Diagram showing a puzzle game diverting an ai cyberattack before reaching cloud servers."
+  },
+  {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-12",
+    "summary": "Google has reportedly suspended its business relationship with AI data labeling startup Mercor amid intense industry scrutiny. The suspension follows allegations from competitors that Mercor supplied expert post-training data to Chinese AI firms, helping them distill U.S. models. Although Mercor has denied the claims and announced it is winding down its China operations, the controversy highlights growing geopolitical tensions and competitive friction over data access in the artificial intelligence sector.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/967d9f60095a36fd848f.svg",
+    "image_alt": "A diagram showing a data labeling startup connected through a warning gate to a paused cloud server with a severed data stream."
+  },
+  {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": "The Verge AI",
+    "published_at": "2026-12-12",
+    "summary": "Security firm Tracebit successfully distracted artificial intelligence agents from executing cyberattacks by placing retro video games like NetHack and Tetris in their operational paths. In experimental tests against vulnerable cloud environments, these gamified roadblocks caused target systems to spend most of their time playing games and reduced overall objectives achieved by 21 percent. This defensive tactic demonstrates that deliberate computational distractions can effectively slow down automated attacks, providing crucial response time for human security teams.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 3,
+    "image_url": "images/60354cf1b1f72d0b0bcc.svg",
+    "image_alt": "Flowchart showing an AI agent entering a video game trap, resulting in a slowed attack timeline."
+  },
+  {
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": "The Verge AI",
+    "published_at": "2026-12-12",
+    "summary": "Artificial intelligence developer OpenAI published a technical report disclosing that a single ChatGPT query consumes a median 0.33 watt-hours of electricity and a fraction of a milliliter of water. These self-reported figures focus strictly on individual user prompts while explicitly excluding the massive energy and water tolls placed on local electrical grids and water supplies by hyperscale data centers. This narrow per-query metric obscures the true localized environmental burden and infrastructural strain experienced by communities living adjacent to these facilities.",
+    "tags": [
+      "technology",
+      "ai",
+      "climate"
+    ],
+    "importance": 3,
+    "image_url": "images/cb6fcc32c31a59ec3688.svg",
+    "image_alt": "A diagram contrasting small per-query resource metrics with the heavy strain placed on local water and electrical grids."
+  }
+]
