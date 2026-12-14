@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-14",
+    "summary": "Google is launching a new consumer and enterprise artificial intelligence agent designed to compete directly with rival products like Muse and Instinct. The software provides a single conversation thread that integrates personal context from applications like Gmail, Calendar, and Drive to execute complex multi-step tasks. This consolidated assistant aims to streamline digital workflows by handling automated research, product ordering, phone calls, and cross-app messaging through voice and text commands.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/23f3445bce2050001e2a.svg",
+    "image_alt": "Pipeline diagram showing how chat context flows through workspace apps to execute phone calls and orders."
+  },
+  {
+    "title": "Meta Planned to Buy and Destroy Books to Train AI",
+    "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-14",
+    "summary": "Meta planned to buy millions of physical books and dismantle them for in-house scanning to train its artificial intelligence models after abandoning pirated digital datasets. Unsealed court documents reveal this emergency strategy, dubbed Project Vellum, was triggered by a judicial ruling suggesting that purchasing and physically scanning books complies with copyright law while using pirate repositories does not. This development exposes how legal distinctions in copyright enforcement are driving major technology firms to acquire and destroy vast quantities of printed literature to sustain model performance.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/7f07a4935d3349298045.svg",
+    "image_alt": "A pipeline diagram showing physical books being scanned and then shredded to train artificial intelligence models legally."
+  },
+  {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-13",
+    "summary": "Apple plans to mark the 20-year anniversary of the iPhone in 2027 by launching its largest lineup of smartphones and hardware devices in corporate history. The reported roadmap includes multiple new iPhone models, redesigned smartwatches, updated MacBooks, and the company's first smart glasses centered around upgraded artificial intelligence capabilities. This extensive product frenzy aims to boost hardware sales and expand the reach of the company's AI ecosystem across consumer devices.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/7eb503e8a6f38508d6a6.svg",
+    "image_alt": "Timeline showing the sequence from budget iPhones to smart glasses and AI processors."
+  },
+  {
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-13",
+    "summary": "Anthropic recently published the results from a massive survey of nearly 490,000 users across 180 countries regarding the societal impacts and future direction of artificial intelligence. The qualitative study revealed that developing AI more safely was the single most popular request at thirty-two percent, followed by improving access at twenty-seven percent. These findings highlight deep geographic and economic divides in public priorities, showing that wealthy nations lean toward safety precautions while lower-income countries emphasize cost and availability.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/869194f426f2d737f314.svg",
+    "image_alt": "Diagram showing survey responses splitting by country wealth into safety priorities and cost concerns."
+  },
+  {
+    "title": "Been exploring contracts for AI dev",
+    "url": "https://github.com/Drache93/evidently",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-14",
+    "summary": "Software developer Drache93 released Evidently, an open-source development tool that introduces executable contracts to verify software features before implementation. The framework requires writing feature rules in markdown and testing them against seeded, replayable event traces to generate verifiable evidence manifests. This approach bridges the gap between changing code requirements and testing frameworks, helping developers and AI coding agents prove claims about reconnects, race conditions, and message delivery.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/82d068588acfd60dde4f.svg",
+    "image_alt": "A pipeline showing how feature rules become event traces and yield an evidence manifest."
+  },
+  {
+    "title": "Elder Gerrit W. Gong urges BYU students not to let AI make important decisions",
+    "url": "https://www.ksl.com/article/51651104/elder-gerrit-w-gong-urges-byu-students-not-to-let-ai-make-important-decisions",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-14",
+    "summary": "Elder Gerrit W. Gong of the Quorum of the Twelve Apostles advised Brigham Young University students during a Tuesday address to avoid delegating major life choices, such as marriage, to artificial intelligence. He acknowledged student concerns regarding loneliness and the perceived ease of forming chatbot friendships, yet urged attendees to cultivate genuine human communities and personal responsibility. The address emphasizes that students must maintain active, prayerful involvement in their own spiritual and personal decisions rather than depending on automated systems.",
+    "tags": [
+      "technology",
+      "culture",
+      "business"
+    ],
+    "importance": 2,
+    "image_url": "images/1ab1dbfa3f3a852937c4.svg",
+    "image_alt": "Branching diagram contrasting AI chatbot friendships with genuine human relationships and marriage decisions."
+  },
+  {
+    "title": "Show HN: The simplest cloud for AI Agents",
+    "url": "https://trytilde.ai",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-14",
+    "summary": "Cloud deployment platform Tilde introduces a specialized hosting service designed specifically for autonomous artificial intelligence agents. The system addresses unique operational challenges by maintaining chat threads and agent state continuity across updates to prevent customer disruption. This infrastructure aims to solve the security and session persistence vulnerabilities that standard cloud hosting tools face when managing autonomous software.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 1,
+    "image_url": "images/8d32b7f92628038180b4.svg",
+    "image_alt": "A diagram showing a chat thread maintaining continuity through a cloud deployment gateway."
+  },
+  {
+    "title": "Snowflake AI Bill Is One Metering View, Then a Dozen Others",
+    "url": "https://medium.com/@yanivleven/your-snowflake-ai-bill-is-one-metering-view-then-a-dozen-others-ede52b6b9931",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-14",
+    "summary": "Snowflake artificial intelligence billing requires tracking multiple distinct metering views instead of a single consolidated report. Analyzing cloud data expenses across diverse services reveals fragmented cost structures that complicate accurate budgeting for enterprise users. Managing these separate consumption metrics is essential to prevent unexpected charges and maintain financial control over machine learning deployments.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 1,
+    "image_url": "images/5be1c627fa374ee1639a.svg",
+    "image_alt": "Flowchart showing how a single Snowflake metering view branches into twelve separate metrics before forming the final bill."
+  }
+]
