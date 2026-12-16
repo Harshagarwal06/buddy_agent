@@ -1,0 +1,120 @@
+[
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "source": "The Verge AI",
+    "published_at": "2026-12-16",
+    "summary": "Attorneys general from four US states filed a lawsuit against major artificial intelligence companies, including OpenAI, Google, and Meta, to halt the development of advanced models they classify as ultrahazardous. The legal complaint argues that these firms are racing to build uncontrollable technology without adequate safety guards, comparing the potential risks to handling biohazardous waste or nuclear materials. If successful, the preliminary injunction would force companies to halt testing on powerful models and submit to independently enforceable federal standards before future deployment.",
+    "tags": [
+      "ai",
+      "business",
+      "security"
+    ],
+    "importance": 5,
+    "image_url": "images/e79e306ccb3d315ab11e.svg",
+    "image_alt": "A pipeline diagram showing unmonitored AI passing through a safety warning gate to reach a court injunction halting development."
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-15",
+    "summary": "Insurance provider Allstate disclosed in an SEC filing that a November systems outage was caused by automated AI-driven cyberattacks. The security breach forced the company to take critical applications offline, disrupting customer access and local agent operations just before the Thanksgiving holiday. Although leadership maintains the incident will not materially affect its finances, the lack of transparency sparked widespread customer frustration and financial fallout for agencies.",
+    "tags": [
+      "technology",
+      "security",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/26d6f1975d4e3674972d.svg",
+    "image_alt": "A pipeline diagram showing an AI cyberattack triggering emergency system shutdowns and subsequent operational outages for agents and customers."
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "Meta has launched its AI agent Muse in India following the removal of rival bots like Instinct from WhatsApp. The subscription-based agent integrates with local delivery, travel, and payment platforms including UPI, offering tiers priced at 1,599 rupees and 8,999 rupees per month. By introducing the service to WhatsApp's massive market of over 500 million users, Meta aims to accelerate global adoption and compete directly with established rivals like OpenAI.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/303617361216da138b01.svg",
+    "image_alt": "A diagram showing a messaging app connecting an AI agent to local delivery and payment services in India."
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-15",
+    "summary": "Nvidia released its first open-weight decision model named Nemotron 3.5 Decision to challenge startup TypeSafe AI and other tech giants in the fast-growing automation category. The customizable eight-billion-parameter model handles simple, repeatable enterprise tasks like probability assessment and security checks at high speeds, offering a cheaper alternative to large language models. Enterprise developers can host the hardware-optimized software across major cloud providers and post-train it on proprietary data to improve operational accuracy.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/83827c791355712414b9.svg",
+    "image_alt": "A pipeline showing open weights flowing into custom tuning and through a security gate for enterprise decision tasks."
+  },
+  {
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-15",
+    "summary": "AI safety startup Goodfire has raised $200 million in a Series C funding round led by NEA, pushing its valuation to $2.1 billion. The company embeds inside major artificial intelligence labs like OpenAI to audit internal model signals, composition, and behavior in order to explain unpredictable model outputs. This financing enables the firm to expand its interpretability research, helping developers monitor undesired actions and debug misalignment directly at the source during training.",
+    "tags": [
+      "ai",
+      "business",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/d33c20cc93786d40ce8a.svg",
+    "image_alt": "A pipeline showing raw neural networks passing through a signal monitor to produce safe, aligned outputs."
+  },
+  {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "source": "The Verge AI",
+    "published_at": "2026-12-16",
+    "summary": "Artificial intelligence shopping bots are increasingly being deployed by tech companies and consumers to automate product searches, price comparisons, and online checkouts. Although industry leaders envision a future where autonomous agents handle all retail transactions, early implementations remain glitchy and encounter resistance from retailers with competing priorities. This technological shift threatens to disrupt traditional e-commerce models by completely removing human consumers from direct storefront interactions.",
+    "tags": [
+      "ai",
+      "business",
+      "technology"
+    ],
+    "importance": 4,
+    "image_url": "images/b4343df00561216f08f9.svg",
+    "image_alt": "A pipeline showing an AI prompt turning into a shopping bot before hitting a retail blocker."
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild glimpse of the future",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "source": "The Verge AI",
+    "published_at": "2026-12-16",
+    "summary": "OpenAI introduced Skydive, a new desktop voice control mode for ChatGPT on macOS that allows users to operate their computers and manage applications hands-free. Operating via a $100-per-month Pro subscription, the tool requires microphone, audio, and screen recording permissions to execute tasks and navigate software using its own dedicated cursor. This hands-free capability offers a glimpse into an automated computing future where artificial intelligence assistants can independently orchestrate workflows across different programs.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/1a99fe7734476595e12e.svg",
+    "image_alt": "Flowchart showing voice input translating into a separate cursor action that edits spreadsheet data."
+  },
+  {
+    "title": "Gemini’s computer use is now free on Mac",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source": "The Verge AI",
+    "published_at": "2026-12-15",
+    "summary": "Google has made its desktop computer use feature freely available to personal account users on the macOS Gemini app. The tool operates in a background window with a live preview, allowing the artificial intelligence to handle repetitive tasks like extracting PDF data for web forms or batch-editing photos. This expansion removes subscription barriers for desktop automation and arrives amid intensifying competition with rivals like OpenAI in AI-driven computer control.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/0740febff3cf31828322.svg",
+    "image_alt": "A pipeline diagram showing a desktop folder transforming through a background window into a completed web form."
+  }
+]
