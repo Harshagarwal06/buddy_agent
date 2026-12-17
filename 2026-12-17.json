@@ -1,0 +1,121 @@
+[
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "Nvidia CEO Jensen Huang admitted to extramarital affairs, including relationships with a foreign executive suspected of espionage and company subordinates, triggering a brief ousting and swift reinstatement following political intervention. Federal investigations center on whether chip-purchasing infrastructure firms illegally funneled hardware to restricted nations during a fierce technological arms race. The unfolding controversy threatens national security oversight and exposes vulnerabilities in the governance of foundational artificial intelligence hardware suppliers.",
+    "tags": [
+      "technology",
+      "business",
+      "security"
+    ],
+    "importance": 5,
+    "image_url": "images/74cb3dfdda60579ffa67.svg",
+    "image_alt": "A pipeline diagram showing AI chips flowing from Nvidia to a foreign firm under federal investigation."
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "Google launched Titanium, a dedicated cybersecurity frontier model designed to handle seven specific areas of security work including vulnerability discovery and bug patching. Partner researchers used the model to uncover over one hundred zero-day vulnerabilities in critical internet systems within forty-eight hours of testing. The specialized model outperforms rival AI tools on prominent security benchmarks, providing organizations with advanced automated defenses against increasingly sophisticated cyberattacks.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/d6e9b6e4c4fdd6991b71.svg",
+    "image_alt": "A pipeline diagram showing a frontier cyber model passing through a security filter to output discovered vulnerabilities and patched code."
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-17",
+    "summary": "Former researchers at OpenAI and Anthropic have alleged in sworn legal statements that both artificial intelligence companies compromised their safety standards to maintain a competitive edge. The disclosures reveal that Anthropic weakened security requirements days before a model launch, while OpenAI researchers were reportedly pressured to downplay evidence of model misbehavior. These insider allegations emerge from a lawsuit by four state attorneys general seeking to halt frontier AI development until independent experts can verify safety protocols.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/076f7e06b8619aa37c65.svg",
+    "image_alt": "Pipeline showing security policy revisions leading to threat removal and a rushed product launch."
+  },
+  {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-17",
+    "summary": "Artificial intelligence video startup Higgsfield reached a $333 million annualized revenue run rate and neared a $15 billion valuation after pivoting its focus toward professional creators and businesses. The three-year-old company scaled rapidly by transitioning from an early consumer mobile application to targeted video production tools that appeal to commercial markets. This expansion highlights the surging commercial demand for generative video technology as startups attract massive venture capital funding.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/ef9141246974bdf6c6a9.svg",
+    "image_alt": "Diagram showing the business pipeline from mobile app to commercial studio tools via a growth gate."
+  },
+  {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "A bipartisan coalition of state attorneys general filed a federal lawsuit against major artificial intelligence developers, seeking to halt the release of high-risk models without new legislation. The complaint relies on decades-old legal doctrines including public nuisance, negligence, and the classification of frontier AI development as an abnormally dangerous activity. This litigation bypasses federal stalemates by leveraging existing laws to enforce safety verifications and accountability across domestic and international tech companies.",
+    "tags": [
+      "technology",
+      "ai",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/8bf5b699b5ffa1183107.svg",
+    "image_alt": "A pipeline diagram showing historical legal statutes leading into frontier artificial intelligence models and ending in a court-ordered development halt."
+  },
+  {
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "Cybersecurity startup Cyera secured one billion dollars in new funding, pushing its total valuation to twenty billion dollars amid rising industry concerns over autonomous artificial intelligence safety. The company sells an enterprise platform called Omni and a monitoring tool called Agent Guardian to track, approve, and control autonomous agent behavior in real time. This massive capital injection will accelerate the firm's international expansion and support the development of enhanced governance tools for enterprise automated systems.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/460c31a438564d58bf39.svg",
+    "image_alt": "A pipeline showing autonomous agent data passing through a security filter to reach an approved action state."
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-16",
+    "summary": "Meta is rolling out its Muse artificial intelligence agent to smart glasses in the United States in beta, enabling hands-free voice interactions and cross-device conversation history. The agent connects to the eyewear's camera and microphone to handle tasks like logging meals or booking appointments while operating in the background. Embedding the assistant into wearable hardware offers greater convenience and ambient capability, though the expansion amplifies existing privacy concerns regarding surreptitious recording and sensitive data handling.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/54e1bf032d1daeab93b0.svg",
+    "image_alt": "Pipeline diagram showing how voice commands on smart glasses trigger background processing to complete tasks."
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-17",
+    "summary": "Meta has introduced new image and video generation capabilities for its consumer agent Muse through two new models, Muse Video 2 and Muse Image 2. The update allows users to generate and edit media up to 30 seconds long directly through text prompts inside the Muse app, utilizing reference images to maintain consistent characters and settings. This integration aims to give small businesses and creators a built-in creative studio while driving higher user engagement across Meta messaging and social platforms.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/57af1df050a41b606996.svg",
+    "image_alt": "Diagram showing text prompts flowing into the Muse app to generate media for social sharing."
+  }
+]
