@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "source": "The Verge AI",
+    "published_at": "2026-12-18",
+    "summary": "Louisiana regulators approved seven new gas-fired power plants proposed by utility Entergy to supply electricity for a massive Meta artificial intelligence data center. The decision marks the first major regulatory test of the federal Bipartisan American Affordability and Jobs Act, which requires that large technology facilities cover their own infrastructure costs rather than burdening local ratepayers. Environmental advocates and dissenting commissioners argue the approval violates the new law, setting the stage for impending legal challenges over utility cost-sharing.",
+    "tags": [
+      "technology",
+      "ai",
+      "business",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/6f4178cdac73cb1cf47f.svg",
+    "image_alt": "A pipeline showing gas plants powering a data center while a federal permitting law protects residential utility bills from rising."
+  },
+  {
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "source": "The Verge AI",
+    "published_at": "2026-12-17",
+    "summary": "OpenAI flagship model GPT-6.3 Astra is appearing in viral social media videos used to perform invasive tasks like reading lips, guessing passwords, and reconstructing shredded documents. Testing reveals mixed accuracy and questionable veracity behind many viral claims, though some concerning privacy-violating capabilities hold up under scrutiny. This trend highlights the rapid proliferation of powerful surveillance tools accessible to everyday users through mainstream artificial intelligence chatbots.",
+    "tags": [
+      "ai",
+      "technology",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/6fbccfa870e3b55dca3e.svg",
+    "image_alt": "A pipeline showing video lip tracking converting into an AI transcript and spreading via viral social media posts."
+  },
+  {
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "source": "The Verge AI",
+    "published_at": "2026-12-17",
+    "summary": "Signal Foundation President Meredith Whittaker warns that frontier artificial intelligence models could render private messaging obsolete within two years. Speaking on a podcast, Whittaker explained that AI agents operating systems are increasingly harvesting personal data like emails, calendars, and encrypted chats to execute automated tasks. This widespread data extraction threatens to bypass encryption protections entirely, potentially stripping applications like Signal of their ability to provide meaningful user privacy.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/3c3a975ad8f97056fc1a.svg",
+    "image_alt": "Diagram showing how AI agents breach operating system barriers to harvest data from private messaging applications."
+  },
+  {
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "source": "The Verge AI",
+    "published_at": "2026-12-17",
+    "summary": "Anthropic has released a new quick write beta feature for the Claude desktop app that allows users to dictate text directly into external applications and websites using keyboard shortcuts. The tool operates in almost any desktop program by listening only while a shortcut is held, without storing audio or utilizing dictations for model training. This capability streamlines cross-application workflows by eliminating the need to manually copy and paste generated text from the main assistant interface.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/1c9b280e7568cd510fb5.svg",
+    "image_alt": "A pipeline showing how keyboard shortcuts convert spoken audio into direct text inside external desktop applications."
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "India's deep tech startups are struggling to secure early-stage domestic venture capital despite billions in overall sector funding. Data shows the number of startups receiving first-time investments fell 53% to 84 in 2026, while capital concentrated heavily in the ten largest funding rounds. Founders report that local investors lack technical expertise and risk appetite, prompting companies like circuit board AI startup Copperhead to relocate their headquarters and intellectual property to the United States.",
+    "tags": [
+      "technology",
+      "business",
+      "world"
+    ],
+    "importance": 3,
+    "image_url": "images/9152456d4cc682935a02.svg",
+    "image_alt": "Diagram showing a circuit board startup failing to secure domestic funds and relocating to the U.S."
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "Thinking Machines Lab has released a limited public web preview of Inkling Interaction, a real-time voice, video, and screen-sharing artificial intelligence model first teased in the spring. The continuous model listens, talks, decides when to interject based on context, and delegates difficult tasks to background agents while maintaining conversation. This launch allows United States users to test the speech technology directly, marking a key milestone for the startup despite ongoing executive departures and a slightly reduced fundraising valuation.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/71c8dee34a928f163eaa.svg",
+    "image_alt": "A flowchart showing a live video stream entering the model, which branches into simultaneous voice responses and background agent tasks."
+  },
+  {
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "source": "The Verge AI",
+    "published_at": "2026-12-17",
+    "summary": "Commerce Secretary Howard Lutnick faced intense bipartisan criticism during a Senate hearing regarding his agency's handling of advanced artificial intelligence chip smuggling into China. Lawmakers grilled Lutnick over alleged delays in placing suspect firms like Megaspeed on restrictive export lists amid a broader national security scandal. The sharp questioning highlights growing congressional frustration over enforcement gaps that could allow foreign adversaries to acquire powerful computing technology.",
+    "tags": [
+      "politics",
+      "security",
+      "business"
+    ],
+    "importance": 2,
+    "image_url": "images/10dafe0d1bdc394364fc.svg",
+    "image_alt": "A visual pipeline showing export controls failing to block restricted microchips from reaching foreign servers."
+  },
+  {
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "source": "The Verge AI",
+    "published_at": "2026-12-17",
+    "summary": "Major financial institutions and retailers are updating their terms of service to declare that human users bear full liability for unauthorized purchases, data leaks, and financial errors committed by autonomous artificial intelligence agents. Banks like Citibank and PNC Bank explicitly warn customers that any transactions initiated by authorized digital assistants will be treated as owner-approved actions. This shifting legal ambiguity leaves consumers unprotected against erratic software behavior as millions of automated agents gain direct access to personal bank accounts and online shopping portals.",
+    "tags": [
+      "ai",
+      "business",
+      "technology"
+    ],
+    "importance": 2,
+    "image_url": "images/5e6ee8ee5faee27d649e.svg",
+    "image_alt": "A pipeline diagram showing a user connecting to an AI agent, which leads to a denied bank liability."
+  }
+]
