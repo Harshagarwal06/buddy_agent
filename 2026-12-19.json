@@ -1,0 +1,121 @@
+[
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "Artificial intelligence developer OpenAI launched a new full-duplex model called GPT-Live-1.2 that enables real-time video chat capabilities within ChatGPT. The updated system allows users to stream their phone camera or screen so the assistant can answer questions about physical surroundings, translate foreign menus, or guide appliance repairs. This update intensifies competition with rival multimodal tools like Google's Gemini Live and establishes foundational visual infrastructure for potential future hardware devices.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 4,
+    "image_url": "images/90e719914373b929fb48.svg",
+    "image_alt": "A phone camera feed processing through an AI model to generate live physical guidance and translations."
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "Wall Street financial analysts project that artificial intelligence developer Anthropic could generate over one trillion dollars in annual revenue by 2031 through rapid technological acceleration. Investment reports from major banks rely on a self-reinforcing cycle where revenue is continually reinvested into massive computing power to train more capable models. However, this growth strategy directly clashes with voluntary corporate safety delays and emerging state regulations seeking to cap computing resources and mandate stricter oversight.",
+    "tags": [
+      "ai",
+      "business",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/0c2894a9bb26dfb21648.svg",
+    "image_alt": "Diagram showing how revenue and compute spending branch into safety delays or accelerated growth."
+  },
+  {
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "source": "MIT Tech Review AI",
+    "published_at": "2026-12-18",
+    "summary": "Major technology companies supporting the artificial intelligence boom are proposing off-grid data centers powered by reciprocating gas engines that release unburned methane. These facilities can generate up to 70 percent more greenhouse gas pollution per megawatt-hour than standard grid power due to a design flaw known as methane slip. Unchecked deployment of these engine fleets threatens to add hundreds of millions of tons of extra climate pollution annually.",
+    "tags": [
+      "technology",
+      "ai",
+      "climate",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/0fb75b127ad3fd67445f.svg",
+    "image_alt": "A pipeline diagram showing how reciprocating engines release unburned methane through slip, driving up greenhouse gas emissions."
+  },
+  {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge AI",
+    "published_at": "2026-12-18",
+    "summary": "The Federal Trade Commission and the Department of Justice announced that tech industry reverse acquihires must undergo mandatory antitrust review. Federal regulators stated that deals combining startup staff transfers with technology licensing agreements cannot bypass reporting laws under the Hart-Scott-Rodino Act. This policy shift targets transactions like Microsoft's 2024 arrangement with Inflection AI, potentially exposing unreported talent and technology acquisitions to federal legal action.",
+    "tags": [
+      "business",
+      "technology",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/b72ee950d8d3293cab9e.svg",
+    "image_alt": "Flowchart showing startup assets and staff transferring through a licensing deal to trigger federal antitrust review."
+  },
+  {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "Andreessen Horowitz investor Martin Casado argues that corporate fears of an artificial intelligence cybersecurity apocalypse are overblown because automated defense tools scale just as fast as threats. Drawing on his background in distributed systems and the Department of Defense, Casado notes that unlike the early internet where threats were asymmetric, artificial intelligence equips defenders with equal capabilities to patch vulnerabilities. This perspective suggests that current rising cyber attacks represent temporary growing pains similar to Y2K rather than an existential long-term threat to enterprise security.",
+    "tags": [
+      "technology",
+      "ai",
+      "security",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/2ee8d15395b92cb81b90.svg",
+    "image_alt": "A diagram showing an AI threat blocked by a defense shield to create a secure corporate network."
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-18",
+    "summary": "The Electronic Frontier Foundation urged Google to provide a universal toggle disabling artificial intelligence features in search results for all consumers. This demand follows Google's recent agreement with the Federal Trade Commission allowing educational institutions to disable these summaries while retaining search access. To demonstrate feasibility, the advocacy group released a browser extension called Just the Links that automatically strips generative summaries from major search engines.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/f17086df940490a63030.svg",
+    "image_alt": "A pipeline diagram showing a search query passing through a browser extension block to reveal standard web links."
+  },
+  {
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge AI",
+    "published_at": "2026-12-18",
+    "summary": "OpenAI expanded its advanced Skydive voice control feature from macOS to the ChatGPT desktop application for Windows. The speedy computer-use tool, which previously required an expensive $100 monthly Pro subscription, is temporarily accessible to Plus and Business Standard subscribers for one hour per week until January 2nd. This expansion allows a broader user base to control desktop applications using voice commands, provided they grant permissions to record audio and screen activity.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/8dea8d7c7c45053c88fa.svg",
+    "image_alt": "Diagram showing how voice commands control desktop apps through a limited trial period."
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI Blog",
+    "published_at": "2026-12-18",
+    "summary": "Google detailed its 2026 artificial intelligence research breakthroughs and the transition toward autonomous agentic systems across science, medicine, and everyday work. The company iterated rapidly on its foundation models, introducing offerings like Gemini Helium and various specialized models designed to balance performance, cost, and safety for high-volume workloads. These technological advancements aim to accelerate human progress while maintaining robust safety frameworks and risk mitigation strategies.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/ee62338fa211941e6e35.svg",
+    "image_alt": "A pipeline diagram showing how foundation models power parallel subagents to complete autonomous engineering and scientific tasks."
+  }
+]
