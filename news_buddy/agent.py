@@ -172,9 +172,25 @@ def _response_tokens(resp) -> int:
     return (usage.get("input_tokens", 0) or 0) + (usage.get("output_tokens", 0) or 0)
 
 
-def _parse_json_object(content: str) -> dict | None:
+def _content_text(content) -> str:
+    """Text of a chat response's content.
+
+    Gemini can return a list of content blocks (text plus thought-signature
+    blocks) instead of a plain string; keep only the text blocks.
+    """
+    if isinstance(content, list):
+        return "".join(
+            block if isinstance(block, str) else str(block.get("text", ""))
+            for block in content
+            if isinstance(block, str)
+            or (isinstance(block, dict) and block.get("type") == "text")
+        )
+    return str(content)
+
+
+def _parse_json_object(content) -> dict | None:
     """Parse a model JSON response, tolerating markdown fences. None if invalid."""
-    text = str(content).strip()
+    text = _content_text(content).strip()
     if text.startswith("```"):
         text = "\n".join(
             line for line in text.splitlines()
