@@ -13,7 +13,7 @@ All model construction is centralized in
 
 ## Providers
 
-`llm.provider` in [`config.yaml`](../config.yaml) selects one implementation:
+The shipped `config.yaml` defaults `llm.provider` to `google` with `gemini-2.5-flash` for both `main_model` (unused by the graph) and `sub_model` (the active summarizer + article image planner). `llm.provider` selects one implementation:
 
 - `nvidia`: a small `httpx` adapter over NVIDIA's OpenAI-compatible
   `/v1/chat/completions` endpoint, authenticated by `NVIDIA_API_KEY`.

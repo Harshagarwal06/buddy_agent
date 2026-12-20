@@ -20,9 +20,13 @@ contract. Supported layouts are `pipeline`, `branching`, `comparison`,
 
 The model-facing visual direction is read from the marked section of
 [`prompts/image_style.md`](../prompts/image_style.md). The generator combines
-that style with the article brief and a negative prompt. The image model is
-asked to leave the visual itself wordless; News Buddy adds a deterministic
-publisher-rendered label band afterward.
+that style with the article brief. Text, person, and logo suppression rests on
+the positive style directive and the deterministic label-band crop — it is not
+implemented as a negative prompt for the default NVIDIA path. A configured
+`images.negative_prompt` that differs from the default causes `_NvidiaImageClient`
+to warn that FLUX.2 accepts no negative prompt and ignores the value. The
+Hugging Face client still uses `negative_prompt`, which is why it remains in the
+shared signature and `ImageSettings`.
 
 ## Providers and output
 
