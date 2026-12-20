@@ -1,0 +1,121 @@
+[
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "source": "The Verge AI",
+    "published_at": "2026-12-19",
+    "summary": "Artificial intelligence advanced rapidly in 2026 as models evolved into autonomous agents and major developers accumulated massive wealth, driving heightened public backlash. This widespread frustration centered on heavy resource consumption by sprawling data centers, immense financial investments, and intense political friction including congressional hearings and new regulatory scrutiny. These conflicting trends set the stage for increased accountability efforts by lawmakers and a contentious political landscape for the technology sector.",
+    "tags": [
+      "ai",
+      "business",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/4cfa5db68cfa257d7ec3.svg",
+    "image_alt": "Diagram illustrating how advancing artificial intelligence capabilities and massive infrastructure expansion triggered intense public backlash and political oversight."
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-19",
+    "summary": "Anthropic co-founder Sam McCandlish announced that upcoming versions of the Opus AI model will block research on pretraining large language models to prevent the technology from advancing beyond human control. Social media backlash was swift, with 291 of 374 tracked responses condemning the policy as anti-competitive behavior designed to kneecap industry rivals. McCandlish defended the voluntary restrictions by arguing that unrestricted AI research could discover compute multipliers that accelerate dangerous capabilities or aid authoritarian governments.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/3dfaf98c61cfba85b799.svg",
+    "image_alt": "A branching diagram illustrating how Anthropic restricts AI pretraining research while permitting other computational tasks."
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-19",
+    "summary": "Federal Aviation Administration whistleblower Michael Rejent disclosed to Congress that a hastily integrated artificial intelligence tool named SMART has left air traffic controllers confused and frustrated by contradicting local expert recommendations. The disclosure describes multiple incidents this fall where conflicting guidance created extra work and increased risks for the flying public. The complaints highlight growing operational friction as agency leadership pushes to expand artificial intelligence duties into high-altitude aircraft supervision.",
+    "tags": [
+      "technology",
+      "security",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/3bc9b04a1196068c7ef8.svg",
+    "image_alt": "Diagram showing how artificial intelligence tool recommendations contradict local experts and increase flight risks."
+  },
+  {
+    "title": "Of course AI can’t make GTA VI",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "source": "The Verge AI",
+    "published_at": "2026-12-19",
+    "summary": "Epic Games Chief Operating Officer Daniel Vogel claimed that artificial intelligence could soon replicate the mechanical features of complex video games like Grand Theft Auto VI within months. Vogel argued during a recent discussion that an exponential curve in technological capability will soon make world scale and interactive systems straightforward for small teams using AI. This perspective highlights a growing divide between tech executives betting heavily on generative tools and critics emphasizing the irreplaceable role of human craftsmanship in major cultural achievements.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/ed28e0e7edf210d5f3e5.svg",
+    "image_alt": "A pipeline showing code flowing through an AI generation engine to produce an open world."
+  },
+  {
+    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "source": "MarkTechPost",
+    "published_at": "2026-12-20",
+    "summary": "Google Research introduced Model Specializer, an experimental agent system that allows domain experts to adapt foundation models to specialized data through natural language. The multi-agent workflow automates data auditing, metric selection, and optimization strategy choices using an isolated sandbox with a strict auditor veto. In simulations across core tasks, the system achieved held-out performance gains in seventy-six percent of runs while reducing the need for dedicated machine learning teams.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/716f68c95a6775a4e3a0.svg",
+    "image_alt": "Pipeline diagram showing text prompt feeding into sandbox agent workflow that outputs a specialized language model."
+  },
+  {
+    "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+    "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+    "source": "MarkTechPost",
+    "published_at": "2026-12-19",
+    "summary": "Amazon Ergo and other advanced open-weight artificial intelligence models utilize a mixture of experts design to decouple total model parameters from active parameters during token processing. Specifically, a learned router analyzes each individual token and directs it to a small subset of specialist sub-networks while keeping the remaining parameter blocks idle. This selective routing architecture enables massive overall model capacities—such as 1.1 trillion parameters—to operate with the computational cost of much smaller active footprints like 55 billion parameters.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/ab546d653a7b9d28c3f8.svg",
+    "image_alt": "A diagram showing a token routed to specific expert networks while others remain idle."
+  },
+  {
+    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+    "source": "MarkTechPost",
+    "published_at": "2026-12-19",
+    "summary": "Inworld AI has launched Realtime STT-1.5, a streaming speech-to-text model paired with an open-source turn detector called SAVA designed for live voice agents. The system achieves a final transcript latency of 58 milliseconds while reducing conversational English word error rates by 34 percent and supporting 30 languages at a flat rate of 10 cents per audio hour. This development enables developers to build more responsive and cost-effective voice applications like phone bots and virtual tutors with significantly fewer conversational interruptions.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/fb40357df3ff186bd84c.svg",
+    "image_alt": "Diagram showing audio streaming into a turn detector module that outputs a rapid speech transcript."
+  },
+  {
+    "title": "Our favorite Installer things of 2026",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "source": "The Verge AI",
+    "published_at": "2026-12-19",
+    "summary": "The Verge published its final weekly newsletter of 2026 highlighting recommended culture, media, and technology products. The curated edition covers upcoming films like Dune Part Three and Avengers Doomsday alongside hardware gadgets such as the Insta360 Toast E Ink photo frame and OpenAI tools. Readers gain a quick roundup of notable year-end media and tech picks to explore during the holiday season.",
+    "tags": [
+      "technology",
+      "culture",
+      "business"
+    ],
+    "importance": 1,
+    "image_url": "images/ce51af3303abefcd8195.svg",
+    "image_alt": "Diagram showing an E Ink frame, movie ticket, and software tool representing newsletter recommendations."
+  }
+]
