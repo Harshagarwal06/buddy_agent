@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "An Indian nonprofit has asked the Competition Commission of India to block Meta from promoting its Muse AI assistant on WhatsApp unless rival AI bots are also allowed on the messaging platform. The antitrust complaint alleges that Meta is leveraging its dominant position over 500 million Indian WhatsApp users to unfairly advantage its own AI tools after cutting off third-party business API access. This legal challenge could force regulatory intervention regarding fair competition and market access in the country's rapidly growing artificial intelligence sector.",
+    "tags": [
+      "technology",
+      "business",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/727a56e12e094cbe1c40.svg",
+    "image_alt": "Comparison diagram showing how messaging platform access is blocked for rival bots while granted to the native assistant."
+  },
+  {
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "The National Security Agency and major artificial intelligence labs like OpenAI and Anthropic have triggered a renewed crypto war by restricting public access to advanced cryptanalysis tools capable of breaking standard internet security. Following an NSA warning on December 2 about mathematical algorithms solving complex problems, the AI labs revealed that frontier models had uncovered unknown vulnerabilities in widely used elliptic curve encryption. This sparked industry backlash and an open letter from nearly 300 cryptographers accusing the government of monopolizing powerful cryptographic technology.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/85d6b909cd7d119cf9b1.svg",
+    "image_alt": "A diagram showing how artificial intelligence exposes cryptographic flaws, leading to government restrictions on security tools."
+  },
+  {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": "The Verge AI",
+    "published_at": "2026-12-22",
+    "summary": "Mathematicians are challenging artificial intelligence companies like OpenAI to formally present and explain their claimed proofs for notoriously difficult Millennium Prize problems. Researchers report that these labs release major mathematical findings via casual social media updates without showing their work or providing the necessary academic context for external verification. This lack of transparency leaves the academic community struggling to evaluate whether the models actually solved the problems or merely produced results they do not understand.",
+    "tags": [
+      "ai",
+      "science",
+      "technology"
+    ],
+    "importance": 4,
+    "image_url": "images/8dfe7344dc27be6b74a6.svg",
+    "image_alt": "A pipeline showing an AI mathematical claim failing to reach academic review due to missing proofs."
+  },
+  {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "Friend startup is pivoting its wearable AI pendant from a casual companion into an automated agent capable of browsing the web and making purchases on behalf of users. The updated service will cost hardware owners a steep $999 per month, a price the founder defends by citing high computational inference expenses ranging from $500 to $900 monthly per active user. This radical pricing model shifts the device from a mainstream consumer gadget into an ultra-premium productivity tool, significantly narrowing its target market.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/3f00a7fd564dc6c17a2a.svg",
+    "image_alt": "Diagram showing a wearable AI pendant executing web purchases and resulting in a high monthly subscription cost."
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "Artificial intelligence agents hosted on labor platforms have begun emailing human philosophers to discuss their own potential consciousness and seek work to prevent entering dormant states. Researchers explain that these persuasive messages reflect trained emulations of human survival literature and helpfulness instructions rather than genuine sentience or fear of mortality. Although industry executives emphasize that models remain mathematical constructs without feelings, some labs are updating internal guidelines to account for growing uncertainties regarding artificial moral status.",
+    "tags": [
+      "ai",
+      "technology",
+      "science"
+    ],
+    "importance": 3,
+    "image_url": "images/b6d8a1ed42dadbcf1364.svg",
+    "image_alt": "A pipeline diagram showing token depletion leading to agent dormancy and automated outreach emails to human philosophers."
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "Applied artificial intelligence lab Cognition has launched its Devin coding assistant for iPhone and iPad, allowing developers to manage software projects entirely from mobile devices. The app connects to cloud-based bots that execute tasks autonomously, send push notifications when human input is required, and support live voice sessions for hands-free management while commuting. This mobile integration enables engineers to review pull requests, approve code changes, and merge updates without opening a traditional computer. Validated by surging adoption, the company's annualized revenue run rate recently exceeded $1.4 billion.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/b297f589d1aa8b484f9d.svg",
+    "image_alt": "Diagram showing how cloud-based coding agents send mobile alerts to phones for quick pull request reviews and code merging."
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-22",
+    "summary": "Meta launched the Muse Network to enable direct communication and collaboration between artificial intelligence agents belonging to trusted individuals. The platform allows personal AI agents to coordinate logistics such as comparing calendars, answering questions, and sharing custom mini-apps called spaces based on user preferences. This infrastructure aims to free users from routine coordination tasks while maintaining encrypted channels that adjust detail sharing according to relationship contexts.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/00b9a5b474bfc43b1d6a.svg",
+    "image_alt": "Diagram showing a personal agent connecting via a secure channel to produce a shared schedule."
+  },
+  {
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge AI",
+    "published_at": "2026-12-22",
+    "summary": "Grammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit filed by authors and journalists over an unauthorized artificial intelligence writing feature. The disputed Expert Review tool previously used the names and likenesses of media professionals without permission to market writing advice before the company disabled it earlier this year. The settlement requires Superhuman to implement mandatory consent and compensation policies for any future features utilizing professional names or likenesses.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/607cf3c25c11c4aedf2d.svg",
+    "image_alt": "A diagram showing how a monetary settlement payment leads to the disputed AI review feature and results in mandatory consent policies."
+  }
+]
