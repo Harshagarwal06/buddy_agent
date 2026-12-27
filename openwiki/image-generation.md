@@ -24,6 +24,12 @@ that style with the article brief and a negative prompt. The image model is
 asked to leave the visual itself wordless; News Buddy adds a deterministic
 publisher-rendered label band afterward.
 
+The NVIDIA client (FLUX.2) accepts no negative prompt. If a non-default
+`negative_prompt` is configured, the adapter logs a warning and ignores it;
+constraints must be expressed positively in the style guide instead. The
+Hugging Face client still honors `negative_prompt`, so it remains in the shared
+signature.
+
 ## Providers and output
 
 `ImageSettings.from_config()` loads provider, model, dimensions, quality,
@@ -52,21 +58,32 @@ Provider calls retry according to the image settings. A content-filtered prompt
 can be retried with a safer article-shaped concept. When all provider attempts
 fail, the generator can create a local SVG placeholder.
 
+Brief validation is separate from generation. `require_article_brief: true`
+means an incomplete article image brief costs that article its image instead of
+stopping the digest. A brief repair step (`brief_retry: true`) asks the model to
+fix only the image plan once, keeping the accepted summary; if repair still
+fails, the article publishes without an image. Over-long labels are trimmed to
+three words / 18 characters rather than failing validation; only missing fields,
+bad layout, wrong label count, or the generic INPUT/SYSTEM/RESULT triad block a
+brief.
+
 The graph distinguishes having a fallback asset from accepting an incomplete
 production issue:
 
 - `images.require_article_brief: true` rejects summaries without a valid
   article brief.
-- `images.require_all: true` reports image failures to the graph and prevents
-  the digest from being published.
+- `images.require_all: false` means a few incomplete briefs cost only those
+  articles their image — the rest of the digest still publishes. `require_all`
+  only raises when every article's brief is invalid, which signals a prompt or
+  model regression worth stopping for.
 - Dry runs never generate images.
 - Test runs skip generation unless `images.generate_in_test_run` is explicitly
   enabled.
 - When `images.enabled` is false, articles continue without generated images.
 
-The current configuration enables both required-brief and require-all behavior,
-so normal publication fails closed instead of silently shipping generic or
-missing visuals.
+The current configuration enables required-brief but disables require-all,
+so publication degrades gracefully instead of failing closed on every bad
+brief.
 
 ## Related pages
 
