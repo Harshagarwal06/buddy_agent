@@ -13,6 +13,10 @@ All model construction is centralized in
 
 ## Providers
 
+The shipped default is `provider: google` with both `main_model` and
+`sub_model` set to `gemini-2.5-flash`; only `sub_model` is used by the graph.
+`main_model` remains configured but unused.
+
 `llm.provider` in [`config.yaml`](../config.yaml) selects one implementation:
 
 - `nvidia`: a small `httpx` adapter over NVIDIA's OpenAI-compatible
@@ -25,6 +29,10 @@ All model construction is centralized in
 - `ollama`: `ChatOllama` after verifying that the configured local server
   exposes the requested model.
 
+Provider imports are lazy: each builder imports its own client stack inside the
+function, and a missing provider dependency raises a clear error pointing at the
+matching optional extra (`pip install '.[google]'`, `.[huggingface]`, or
+`.[ollama]`). Unknown providers raise a clear error naming the valid choices.
 There is no `LLMManager`, `generate_text()`, or model-generated embedding method
 in this module. Article embeddings are a separate Google-specific concern in
 [`news_buddy/rag.py`](../news_buddy/rag.py).
