@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-27",
+    "summary": "President Donald Trump warned congressional Republicans that a newly passed chip export control bill could make a Chinese attack on Taiwan inevitable and lead to global conflict. The legislation, which passed both the House and Senate unanimously, aims to restrict China's access to advanced artificial intelligence semiconductors. The bill will automatically become law unless Trump vetoes it before the end of the year, despite China threatening resolute countermeasures.",
+    "tags": [
+      "technology",
+      "politics",
+      "security"
+    ],
+    "importance": 5,
+    "image_url": "images/2a0fe503eb35d00a8ede.svg",
+    "image_alt": "Pipeline showing how a chip export bill leads to restricted semiconductors and heightens the threat of conflict over Taiwan."
+  },
+  {
+    "title": "Indian courts have more than 50M pending cases – can AI help?",
+    "url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-28",
+    "summary": "Indian courts face a staggering backlog of over 50 million pending cases that have left more than three-quarters of the nation's prisoners awaiting trial in jail. To combat this crisis, startups like Adalat AI have deployed technology across a quarter of the country's courtrooms to automate clerical tasks such as speech-to-text transcription and paperless filing. These tools have successfully doubled the daily output of recorded witness statements, offering a potential pathway to ease the crippling administrative inefficiencies of the judicial system.",
+    "tags": [
+      "technology",
+      "ai",
+      "world"
+    ],
+    "importance": 4,
+    "image_url": "images/9dcb76ff8c95b86dd465.svg",
+    "image_alt": "Diagram illustrating how AI digitization converts paper court files into fast digital filings to reduce backlogs."
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-27",
+    "summary": "Asia-Pacific financial and government systems faced heightened cyber alerts after dozens of Chinese payment firms and regional institutions suffered AI-assisted breaches during Christmas week. Attackers compromised internal enterprise software and direct banking connections to execute unauthorized transactions and expose millions of personal records across China, Japan, and South Korea. These widespread incidents prompted financial authorities to demand urgent cybersecurity upgrades as regional vulnerabilities in critical infrastructure continue to emerge.",
+    "tags": [
+      "security",
+      "technology",
+      "world"
+    ],
+    "importance": 4,
+    "image_url": "images/4783ea3b7d08e1663c91.svg",
+    "image_alt": "A pipeline diagram showing software connections leading to unauthorized transactions and security blocks."
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-27",
+    "summary": "Google announced the integration of new safety guardrails into its Gemini artificial intelligence models to prevent users from weakening widely used cryptographic schemes. The policy update and model adjustments follow discussions with the United States government and recent industry concerns regarding potential AI-driven threats to online encryption. These restrictions aim to block attacks on digital security while still allowing developers to port software to post-quantum cryptography.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/f1f522bdb1f0bbadeb79.svg",
+    "image_alt": "A branching flowchart showing Gemini models blocked from weakening encryption while allowed to perform post-quantum upgrades."
+  },
+  {
+    "title": "AI Adoption and Inequality (2025)",
+    "url": "https://www.imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-28",
+    "summary": "International Monetary Fund researchers published a working paper examining how artificial intelligence adoption affects economic inequality and wage distribution. Using household microdata and a calibrated task-based model, the authors found that while AI may reduce wage inequality by displacing high-income workers, this effect is offset by productivity gains and higher capital returns for those same workers. Consequently, firm-level adoption choices drive a significant increase in wealth inequality, creating a complex trade-off for policymakers between economic efficiency and equitable wealth distribution.",
+    "tags": [
+      "ai",
+      "business",
+      "world"
+    ],
+    "importance": 4,
+    "image_url": "images/8eb6a379d62e70b70e9c.svg",
+    "image_alt": "Economic model illustrating how high-wage job displacement and capital returns branch into an amplified wealth inequality gap."
+  },
+  {
+    "title": "Abolish AI: There're many who reject the logic of the machine. You are not alone",
+    "url": "https://abolish-ai.net/",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-28",
+    "summary": "Global anti-AI and data center resistance movements are expanding through grassroots organizing against resource consumption, worker exploitation, and climate impacts. Grassroots groups in Europe and beyond are mobilizing data center moratoriums as Dutch facilities consume 5 percent of national electricity and scientific studies confirm severe environmental footprints. These coordinated protests aim to halt unchecked infrastructure expansion and challenge the logic of automated systems before further community resources are depleted.",
+    "tags": [
+      "technology",
+      "climate",
+      "world"
+    ],
+    "importance": 3,
+    "image_url": "images/c4d0c4a01aab1335fe96.svg",
+    "image_alt": "A pipeline diagram showing server racks consuming grid power and causing environmental damage."
+  },
+  {
+    "title": "Openweights.club – Build your own AI at home",
+    "url": "https://openweights.club/",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-28",
+    "summary": "Openweights.club launched a catalog platform that enables users to run artificial intelligence models locally on personal computers. The site lists storage requirements ranging from 6.2 gigabytes to over 780 gigabytes for various unrestricted models, though operators note these are untested internal playground options. This resource allows privacy-conscious individuals to deploy customized machine learning systems directly on their existing hardware without relying on external cloud servers.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 2,
+    "image_url": "images/449a4bb464e80708dbd6.svg",
+    "image_alt": "A flowchart showing a personal computer connecting to a local storage drive and loading an unrestricted model catalog with specific memory requirements."
+  },
+  {
+    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+    "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+    "source": "Hacker News AI",
+    "published_at": "2026-12-28",
+    "summary": "Artificial intelligence forensics is emerging as a critical field to uncover hidden biases, hallucinations, and security vulnerabilities within large language models. Security researchers and forensic analysts are deploying specialized benchmarks and testing protocols to probe how artificial intelligence systems process unauthorized targets and unproven theories. Developing rigorous forensic evaluation methods helps organizations mitigate unpredictable model behaviors before deployment.",
+    "tags": [
+      "ai",
+      "security",
+      "technology"
+    ],
+    "importance": 1,
+    "image_url": "images/3c11a85936cdddaf9244.svg",
+    "image_alt": "A pipeline diagram showing an AI model probe flowing through a safety gate to produce a forensic audit."
+  }
+]
