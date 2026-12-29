@@ -1,0 +1,120 @@
+[
+  {
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source": "The Verge AI",
+    "published_at": "2026-12-28",
+    "summary": "President Donald Trump announced he will not sign the Export Controls Modernization Act of 2026 targeting China's access to advanced artificial intelligence chips, but will allow the legislation to become law automatically. The unanimously passed congressional package bans sales of Nvidia's advanced Blackwell chips, mandates location-verification tracking mechanisms for exported hardware, and imposes higher penalties for violations. Although Trump criticized the measure as misguided and harmful to bilateral relations, the legislation proceeds into law without his signature after the constitutional ten-day review period.",
+    "tags": [
+      "technology",
+      "politics",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/38014fb1eb62044c61cd.svg",
+    "image_alt": "A pipeline showing a microchip passing through a location security check before reaching a blocked export crate."
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-28",
+    "summary": "Artificial intelligence tools are driving a massive surge in software vulnerabilities, with federal databases recording over 107,000 security flaws through November. This explosive growth forces corporate security teams into frantic panic patching as automated attackers exploit the same technology to accelerate breaches. Consequently, employment for information security analysts is projected to surge twenty-one percent over the coming decade to manage the mounting digital defense workload.",
+    "tags": [
+      "ai",
+      "technology",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/61b1c77da017e817d6ec.svg",
+    "image_alt": "Pipeline showing code generation creating security flaws that drive demand for defense jobs."
+  },
+  {
+    "title": "The AI race to where?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "source": "The Verge AI",
+    "published_at": "2026-12-28",
+    "summary": "Artificial intelligence development has accelerated into a frantic rush characterized by enormous financial investments and relaxed safety standards despite an unclear ultimate destination. Technology companies, investors, and political leaders frequently invoke a single race toward artificial general intelligence, yet the landscape actually consists of overlapping competitions with conflicting goals and participants. This lack of a unified definition obscures whether current capability leaps serve genuine market demand or merely satisfy an abstract urge to outpace rivals.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/482ce480c522cbf1c34f.svg",
+    "image_alt": "A branching diagram mapping how intense funding and safety compromises lead into fragmented artificial intelligence race goals."
+  },
+  {
+    "title": "I’m ready to hand my inbox over to AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "source": "The Verge AI",
+    "published_at": "2026-12-28",
+    "summary": "Artificial intelligence tools are shifting from simple writing assistants to autonomous inbox managers that filter out email noise and present users with curated to-do lists. Early testing shows that new AI inbox interfaces successfully isolate critical messages and automatically generate draft replies for routine correspondence. This development promises to reduce daily email fatigue and transform how people process digital communications, though privacy concerns and brittle computer interfaces remain notable hurdles.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/f5fd4c889c2b2d7b663e.svg",
+    "image_alt": "A pipeline diagram showing raw emails filtered by artificial intelligence into a clean task list with reply options."
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-28",
+    "summary": "Tech industry leaders recently shared strategic survival lessons for artificial intelligence founders facing the threat of foundational labs encroaching on application markets. Venture capitalist Rob Toews and other startup executives noted that specialized firms like Cursor and ElevenLabs successfully outmaneuvered major platform priorities through rigorous execution and narrow operational focus. These insights indicate that early-stage ventures can thrive alongside dominant models by maintaining deep specialization rather than retreating from overlapping product categories.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/38638d1f7eebe80d208c.svg",
+    "image_alt": "A branching flowchart showing how startups survive foundational lab competition through narrow focus rather than broad strategies."
+  },
+  {
+    "title": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "source": "The Verge AI",
+    "published_at": "2026-12-28",
+    "summary": "Artificial intelligence writing tools have proliferated across publishing platforms and literary magazines, triggering widespread anxiety and public accusations of fraud in 2026. At the center of this controversy is the detection startup Pangram, which aims to verify human authorship but instead divides the literary community into opposing camps of evangelists and skeptics. This deepening schism threatens writers' reputations and undermines institutional trust across the media landscape as stakeholders struggle to police automated prose.",
+    "tags": [
+      "technology",
+      "ai",
+      "culture"
+    ],
+    "importance": 2,
+    "image_url": "images/f240c2ab5fc25705b55b.svg",
+    "image_alt": "A branching diagram shows an AI manuscript splitting into a detection tool and a literary community split."
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-28",
+    "summary": "OpenAI chief scientist Jakub Pachocki proposed using text prediction accuracy, known as perplexity, as a shared metric to pace frontier artificial intelligence development and maintain safety limits. Preliminary evaluations revealed that foundational models with drastically different reasoning capabilities can finish initial training with identical perplexity scores, exposing potential blind spots in the metric. Establishing such collective thresholds could help labs coordinate research speed, though researchers note significant challenges in standardizing these measurements across competing organizations.",
+    "tags": [
+      "ai",
+      "technology",
+      "security"
+    ],
+    "importance": 2,
+    "image_url": "images/cf48c7ec76369e903eb2.svg",
+    "image_alt": "Diagram showing how text prediction scores fail to capture differing reasoning capabilities in artificial intelligence models."
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "source": "Google AI Blog",
+    "published_at": "2026-12-28",
+    "summary": "Google Search introduced six new features integrating AI mode, wallet data, and calendar tools to help users achieve their 2027 New Year's resolutions. The updates connect personal financial accounts, custom fitness planning, and local booking directly into search queries to streamline goal tracking. These integrations aim to bridge the gap between setting intentions in December and maintaining habits past January by automating personalized action plans.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "importance": 2,
+    "image_url": "images/7a5e2f7b84ca3cf36a5f.svg",
+    "image_alt": "A three-step pipeline showing a budget ledger leading to a training schedule and ending in a class booking calendar."
+  }
+]
