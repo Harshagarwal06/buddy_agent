@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-29",
+    "summary": "Nvidia experienced a 40% stock decline from its October peak following revelations regarding CEO Jensen Huang and a congressional inquiry regarding national security. Despite the leadership crisis and a potential slowdown in venture activity, the chipmaker maintains a $3.4 trillion market cap after participating in 139 investment deals in 2026 alone. This massive funding network accelerates artificial intelligence development across numerous startups, making the semiconductor giant's stability vital to the broader tech industry.",
+    "tags": [
+      "business",
+      "ai",
+      "technology"
+    ],
+    "importance": 5,
+    "image_url": "images/b0d7b594ff2014db2012.svg",
+    "image_alt": "Diagram showing semiconductor investment flowing into startups and leading to a sharp stock market decline."
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-29",
+    "summary": "Chinese electric vehicle maker XPeng expects its humanoid robotics division to generate more profit than its automotive business within three to four years. The company plans to begin mass production of its IRON humanoid robot in January 2027, leveraging seventy-five percent of its existing autonomous driving and AI technologies. This strategic shift positions robotics as a major growth driver alongside international expansion, potentially transforming the automaker into a broader physical artificial intelligence enterprise.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/3bea9daedfd8b38c1faf.svg",
+    "image_alt": "Pipeline showing electric vehicle technology flowing into a humanoid robot to drive increased financial profit."
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-29",
+    "summary": "Artificial intelligence technology is projected to become significantly cheaper for everyday users while simultaneously growing more expensive for infrastructure builders to construct by 2027. Recent industry data shows that while token consumption surged by 89%, overall token spending remained completely flat due to surging efficiency and affordability gains. This widening gap between soaring infrastructure costs and stagnant revenue generation threatens the financial viability of many smaller cloud providers and enterprise buyers.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/42c55e6007e2fcfcad3a.svg",
+    "image_alt": "Pipeline showing rising infrastructure costs leading to cheap token usage and flat revenue generation."
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-30",
+    "summary": "Meta chief artificial intelligence officer Alexandr Wang privately told startup founders that advanced technology will outperform humans in building businesses and could potentially hollow out the wider economy. Leaked recordings from a private summer event revealed these stark warnings, which sharply contrast with the public narrative that automation will merely empower workers. The internal divergence highlights growing concerns among industry leaders about extreme wealth concentration and the long-term societal stability of labor markets.",
+    "tags": [
+      "ai",
+      "business",
+      "technology"
+    ],
+    "importance": 4,
+    "image_url": "images/7ddbfc3ea48788efbabd.svg",
+    "image_alt": "Diagram showing automated revenue funneled through a corporate bottleneck to force wealth redistribution."
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "source": "The Verge AI",
+    "published_at": "2026-12-29",
+    "summary": "Sony updated its privacy policy to use personal data collected from PlayStation accounts for training artificial intelligence models without providing users a clear way to opt out. The policy change took effect retroactively in September, though notifications were only sent out to gamers months later in December. This retroactive update deprives millions of users of control over their personal information, including names, billing details, and account credentials used in machine learning datasets.",
+    "tags": [
+      "technology",
+      "business",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/21d90cfe151a67b10744.svg",
+    "image_alt": "A pipeline showing personal user data feeding directly into artificial intelligence training without an exclusion option."
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-29",
+    "summary": "TechCrunch journalists published investigative scoops throughout 2026 spanning cybersecurity, artificial intelligence, venture capital, and climate technology. Notable reports included uncovering the CEO of hacking tool maker Trenchant selling exploits to a Russian broker for crypto, and tracking semiconductor startup Positron securing a $230 million Series B round before raising another $875 million. These original investigations reveal hidden business dealings and illicit activities within the technology sector.",
+    "tags": [
+      "technology",
+      "business",
+      "security"
+    ],
+    "importance": 3,
+    "image_url": "images/e504bd5714bc239b480a.svg",
+    "image_alt": "Diagram showing how document investigations lead to legal consequences and major startup funding rounds."
+  },
+  {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "source": "The Verge AI",
+    "published_at": "2026-12-29",
+    "summary": "Meta artificial intelligence chief Alexandr Wang predicted at a private startup event that advanced artificial intelligence will eventually outrun human capabilities and build businesses better than people. In a recorded 45-minute talk, he suggested that a few giant labs would eventually hollow out human society and economy. Wang later apologized for his language and stated that his provocative remarks exploring extreme scenarios were taken out of context.",
+    "tags": [
+      "ai",
+      "business",
+      "technology"
+    ],
+    "importance": 3,
+    "image_url": "images/3d0162a75342d27bc1fd.svg",
+    "image_alt": "A diagram mapping Meta AI chief Alexandr Wang's leaked private comments about artificial intelligence to the resulting public apology and corporate implications."
+  },
+  {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "source": "The Verge AI",
+    "published_at": "2026-12-29",
+    "summary": "Artificial intelligence provider Anthropic has introduced a native office suite featuring document, spreadsheet, and slide tools integrated directly into the Claude chatbot interface. Users can seamlessly convert chat logs into formatted presentations and shareable files with simple text prompts. This tight integration threatens to accelerate the generation of low-effort workplace content by blurring the lines between human thought and automated filler.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 1,
+    "image_url": "images/f1a6058ea4c4eab9700a.svg",
+    "image_alt": "A pipeline showing a chat window transforming into a document and slide deck."
+  }
+]
