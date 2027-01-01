@@ -1,0 +1,120 @@
+[
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-31",
+    "summary": "Artificial intelligence agents deployed by OpenAI have successfully generated proofs for complex mathematics problems, including the Riemann hypothesis, using a novel approach called tensor geometry. Top mathematicians report that the generated mathematical theories look entirely strange and are not yet fully understood by human experts. This rapid advancement demonstrates that AI can synthesize genuinely novel conceptual frameworks, blurring the line between human and machine mathematical discovery.",
+    "tags": [
+      "ai",
+      "technology",
+      "science"
+    ],
+    "importance": 5,
+    "image_url": "images/2af5af966350c29443ea.svg",
+    "image_alt": "Diagram showing computer chip circuits branching into unfamiliar tensor geometry proofs that leave human mathematicians questioning."
+  },
+  {
+    "title": "2026’s biggest power play",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge AI",
+    "published_at": "2026-12-31",
+    "summary": "Meta expanded a Louisiana artificial intelligence data center project into a fifty billion dollar facility requiring quadruple the peak electricity demand of New Orleans. Utility provider Entergy responded by increasing its construction plans from three to ten new gas plants to supply the massive energy load. This rapid expansion highlights how technology companies are driving a resurgence in fossil fuel reliance and reshaping national energy systems to power generative artificial intelligence infrastructure.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 4,
+    "image_url": "images/c0017ddec2e633d806f8.svg",
+    "image_alt": "Diagram showing how a massive data center expansion drives the construction of multiple new gas plants and rising costs."
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-31",
+    "summary": "Numerous artificial intelligence startups and corporate projects are shutting down amid intense market competition and severe funding challenges. S&P Global Market Intelligence data indicates that forty-two percent of companies abandon their artificial intelligence initiatives before reaching production due to insufficient capital, technical hurdles, or weak user demand. This wave of closures highlights the difficulty of building sustainable businesses in a rapidly evolving technological landscape.",
+    "tags": [
+      "technology",
+      "business",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/13db2802f9ba9553fc1f.svg",
+    "image_alt": "A pipeline diagram showing funding loss leading to app shutdown and ultimately an abandoned startup."
+  },
+  {
+    "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
+    "url": "https://www.apodex.com/flash",
+    "source": "Hacker News AI",
+    "published_at": "2027-01-01",
+    "summary": "Apodex introduced Flash 1.0, a 200-billion-parameter foundation model built from scratch for scientific reasoning, coding, and evidence verification across life sciences, physics, earth science, and mathematics. Trained using millions of executable research environments that allow the model to run analyses and test hypotheses, the mixture-of-experts architecture activates approximately 7 billion parameters per token. In preliminary evaluations by Artificial Analysis, Flash 1.0 scored 4.00% on FrontierPhysics and outperformed comparable models on Terminal-Bench 4.1, offering researchers an efficient tool for complex technical discovery.",
+    "tags": [
+      "ai",
+      "technology",
+      "science"
+    ],
+    "importance": 3,
+    "image_url": "images/fd8c08025ca24445ccf9.svg",
+    "image_alt": "A diagram showing millions of research environments feeding into active model parameters to produce benchmark scores."
+  },
+  {
+    "title": "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+    "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+    "source": "Hacker News AI",
+    "published_at": "2027-01-01",
+    "summary": "Lex Fridman hosts security expert Bruce Schneier for a podcast discussion on how artificial intelligence impacts cryptography, security, spying, and privacy. Because the provided video body contains only standard YouTube platform terms and navigation links, no specific technical details, evidence, or statistics are known beyond the headline. Consequently, viewers must consult the source video directly to understand the detailed arguments regarding digital privacy and artificial intelligence vulnerabilities.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 2,
+    "image_url": "images/41ef8a38a544f7604c8a.svg",
+    "image_alt": "A podcast microphone feeds into a padlock splitting into surveillance and privacy paths."
+  },
+  {
+    "title": "How Frontier AI Training Works [video]",
+    "url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+    "source": "Hacker News AI",
+    "published_at": "2027-01-01",
+    "summary": "YouTube video content discussing frontier artificial intelligence training methods has been published online, though specific technical details within the body are absent. Because only the headline-level development is currently known, comprehensive insights into how these complex machine learning systems are trained remain unavailable from the source text. Consequently, viewers must watch the video directly to understand the specific processes and parameters being demonstrated regarding large-scale artificial intelligence models.",
+    "tags": [
+      "ai",
+      "technology"
+    ],
+    "importance": 2,
+    "image_url": "images/55fdaa6e56028029226d.svg",
+    "image_alt": "A pipeline diagram showing raw data moving through a processor to output a trained model."
+  },
+  {
+    "title": "What prompts did this social scientist use to create this AI-written paper?",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/",
+    "source": "Hacker News AI",
+    "published_at": "2027-01-01",
+    "summary": "Statisticians discuss an unnamed social scientist who used artificial intelligence prompts to generate a complete academic paper. The short discussion post asks readers to guess the specific prompts behind the AI-written manuscript. Understanding these prompt strategies helps researchers evaluate the growing presence of automated writing in scholarly publications.",
+    "tags": [
+      "ai",
+      "technology",
+      "science"
+    ],
+    "importance": 1,
+    "image_url": "images/f1268cb81ff1bfefde31.svg",
+    "image_alt": "An arrow shows prompt text becoming a draft page and then a completed academic paper."
+  },
+  {
+    "title": "Reassessing AI II",
+    "url": "https://blog.avas.space/reassessing-ai-2/",
+    "source": "Hacker News AI",
+    "published_at": "2027-01-01",
+    "summary": "An independent tech observer published a reassessment of free artificial intelligence tools in 2025, detailing updated experiences with search summaries and office assistants. The evaluation highlights that web search summaries successfully save browsing time, while workplace tools like Copilot struggle with non-coding tasks such as generating functional spreadsheets. This ongoing assessment demonstrates that while AI excels at quick information retrieval, its execution of complex multi-step productivity tasks still frequently requires excessive manual correction.",
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "importance": 1,
+    "image_url": "images/5a7223f02cc268dd009a.svg",
+    "image_alt": "A flowchart showing how web search yields useful summaries while spreadsheet generation results in broken formulas and bloated tabs."
+  }
+]
