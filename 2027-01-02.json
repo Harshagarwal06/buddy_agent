@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Meet the new tech laws of 2027",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "source": "The Verge AI",
+    "published_at": "2027-01-01",
+    "summary": "State governments have enacted sweeping new regulations targeting artificial intelligence and social media to limit online mental health hazards and curb rising energy costs. The legislation includes bans on child-targeted algorithmic feeds, mandatory disclosure requirements for deepfakes, and stricter transparency rules regarding data center resource usage. These regulations fundamentally alter how digital platforms operate regionally while establishing crucial data points for evaluating potential federal tech policy.",
+    "tags": [
+      "technology",
+      "ai",
+      "politics"
+    ],
+    "importance": 4,
+    "image_url": "images/326b8c8c507073e0d390.svg",
+    "image_alt": "A flowchart showing a child account passing through an age verification gate to reach a restricted feed."
+  },
+  {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source": "The Verge AI",
+    "published_at": "2027-01-01",
+    "summary": "Artificial intelligence firm Anthropic unintentionally transmitted user chat titles and location data to third-party fraud prevention platform Sift for more than two years. The data sharing affected web and desktop applications across all user plans and occasionally included word-for-word prompt quotes alongside mobile location details. This incident highlights ongoing privacy risks surrounding background data collection practices and vendor integrations in consumer artificial intelligence software.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 4,
+    "image_url": "images/504979cf37d70ed7832f.svg",
+    "image_alt": "A branching flow showing chat and location data moving from Claude applications to an external fraud platform and subsequently to deletion."
+  },
+  {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge AI",
+    "published_at": "2027-01-01",
+    "summary": "Plaud disclosed a cybersecurity incident where an unauthorized actor accessed certain customer voice recordings, transcriptions, and artificial intelligence summaries stored in cloud infrastructure. The affected manufacturer of standalone voice-recording devices and notetaking tools has not revealed the total number of impacted users or exposed files. This breach leaves individuals who were recorded by device owners with no direct notification mechanism or option to opt out of data collection.",
+    "tags": [
+      "technology",
+      "security",
+      "ai"
+    ],
+    "importance": 3,
+    "image_url": "images/5c338f35e31a35891c25.svg",
+    "image_alt": "A pipeline diagram showing unauthorized access from a cloud server to exposed private customer recordings and transcripts."
+  },
+  {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "published_at": "2027-01-01",
+    "summary": "Major social media platforms including Threads, Instagram, Bluesky, and TikTok are introducing new tools that allow users to actively customize and train their recommendation algorithms. These features let individuals explicitly specify topic preferences, adjust content duration, and privately steer their feeds away from unwanted material like stressful news. This shift transforms rigid platform-controlled feeds into flexible streaming-style experiences, helping users regain control over their digital consumption and engagement.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "importance": 3,
+    "image_url": "images/f265dd7f4f58a4c3e6ed.svg",
+    "image_alt": "A pipeline diagram showing how default social feeds pass through user customization controls to generate a personalized content stream."
+  },
+  {
+    "title": "This Week in Tech: AI Proofs, Data Breaches, and a Plan to Wire the Moon - TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkw5aTdWNjVuMlp3clJoRGNOYUY4OTFQMFBzR1ZOVENQa1plWmVldTRPeWRaRDk5T1JBNzlGNERRSTRPM2EyTWhOcVFlbEtsTGl6ZEFNMnJEeXI2aWpBWXQwQVJfb1daYWNVVG5CZjk0T2NOb0w3dHAzYnNaZWdMRnZVTGxPQm1ESHB1ZUloUDFkaG9sVmVwMzhNVU5OQW9rcU1pbE9hS1hCb2M?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2027-01-02",
+    "summary": "TechRepublic published a weekly technology roundup covering recent developments in artificial intelligence proofs, cybersecurity data breaches, and a proposed infrastructure plan to wire the moon. The briefing aggregates multiple major industry stories to highlight current trends spanning enterprise security, lunar communication networks, and automated reasoning systems. These updates provide technology professionals with a concise overview of significant technical milestones and emerging vulnerabilities shaping the global landscape.",
+    "tags": [
+      "technology",
+      "ai",
+      "security"
+    ],
+    "importance": 3,
+    "image_url": "images/ed3dc92d97ad5339d850.svg",
+    "image_alt": "A pipeline diagram showing AI proofs leading to data breaches and finally to a plan for wiring the moon."
+  },
+  {
+    "title": "What to Look Out for in AI This 2027: From Intelligent Agents to Humanoid Robots - Kingy AI",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGU2xValZ4TVFJT3FzT3lobk9fZDRSWDlUMEVzMzlhc2tKTm5pbF9YWmdoQlpPa0dHaEJDTXh2Ulk0ZWptbzkwUFBWN1NWbmozOWVjUUVnS1Q2X005WndxWkcySUtXTDhKaU1rUEcxX0MzRGNXaGYyUTRNR2l1UQ?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2027-01-02",
+    "summary": "Kingy AI released a forward-looking forecast detailing major artificial intelligence trends expected to emerge by the year 2027, highlighting intelligent agents and humanoid robots. The publication outlines rapid capability scaling across autonomous software tools and embodied robotics applications over the coming years. These projected advancements signal a broader commercial shift toward highly autonomous digital and physical systems across various industries. Only the headline-level development is known.",
+    "tags": [
+      "ai",
+      "technology",
+      "business"
+    ],
+    "importance": 2,
+    "image_url": "images/2bdf3a8754858e0d0554.svg",
+    "image_alt": "A pipeline showing software agents leading to humanoid robots and resulting automation."
+  },
+  {
+    "title": "Google Has Begun Limiting the Capabilities of Artificial Intelligence — Reuters - UA.NEWS",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlFDTTBHbnNwcXh6Q0VBZkpRN2hjc0NZMklqN3dpMXZMWVluRjZtSkN2ZEVwZC0xNnFWM0tnOC1kQkJYNTlpWWxzV3o1Z2I3WC1sZE45RUhwcHZkNHVaOGg3V0RBMkdGWUktY1hfcHA5d091b0UyUmRNU1czckJxX0tKZjNtd2Z5WC0wV3BTUnR1bXhUZlE?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2027-01-01",
+    "summary": "Google has started restricting certain functional capabilities of its artificial intelligence systems according to recent reports. Because the full body of the source text is currently unavailable, only this headline-level development is known at this time. Monitoring these operational adjustments helps clarify how major tech providers manage the performance boundaries of their advanced software models.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 1,
+    "image_url": "images/cd38fa4e3067290ee6b9.svg",
+    "image_alt": "A software model passes through a throttle gate leading to reduced processing capabilities."
+  },
+  {
+    "title": "Gemini 4 Hydrogen: Price, Benchmarks and Who Gets It - Fello AI",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IaE5YYjBFaHpkanlKaU9UR3NoZlVLR2p0aU9VbGJNT1B3bTRqZ2Z1UnVsV1BQRmJqVVJRek15WlBCY2pqaG8xYmxreUVwUlk?oc=5",
+    "source": "Google News Gemini",
+    "published_at": "2027-01-01",
+    "summary": "Fello AI published details regarding the Gemini 4 Hydrogen model, covering its pricing structure, performance benchmarks, and target availability. The release outlines specific cost tiers and computational metrics for the new artificial intelligence offering. These benchmarks provide users and enterprises with the necessary data to evaluate the model's efficiency and deployment suitability before adoption.",
+    "tags": [
+      "technology",
+      "ai",
+      "business"
+    ],
+    "importance": 1,
+    "image_url": "images/a7261a05efeb1aeaed69.svg",
+    "image_alt": "Pipeline showing how AI model processing flows through benchmarks to determine pricing tiers."
+  }
+]
